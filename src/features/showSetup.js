@@ -11,6 +11,7 @@ const {
 const logActivity = require('../core/logger');
 const { ch_Show } = require('../core/constants');
 const { getNickname } = require('../utils/interactionUtils');
+const { addRoleToThreadSilently } = require('../utils/threadUtils');
 
 const COMMAND_NAME = 'Skapa årets show';
 const PREFIX = 'arsshow_';
@@ -426,15 +427,10 @@ async function restorePermissions(channel, previous) {
 	return ok;
 }
 
-// Adds a role's members to a thread without pinging: post a plain message, edit the role
-// mention in (edits don't notify, but still add mentioned members), then delete it.
+// Adds a role's members to a thread without pinging — see utils/threadUtils.
 async function addRoleToThread(thread, rhythmName, role, errors) {
-	const text = 'Årets show: ' + rhythmName;
 	try {
-		const msg = await thread.send({ content: text, allowedMentions: { parse: [] } });
-		await msg.edit({ content: text + ' <@&' + role.id + '>', allowedMentions: { roles: [role.id] } });
-		await new Promise(r => setTimeout(r, 1000));
-		await msg.delete();
+		await addRoleToThreadSilently(thread, role.id, { text: 'Årets show: ' + rhythmName });
 	} catch (error) {
 		logActivity('Could not add @' + role.name + ' to thread ' + thread.name + ':', error);
 		errors.push(`@${role.name} kunde inte läggas till i tråden "${rhythmName}".`);
