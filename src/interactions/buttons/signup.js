@@ -31,7 +31,8 @@ module.exports = {
             customId.startsWith('listaInstrument_') ||
             customId.startsWith('sendReminder_') ||
             customId.startsWith('reminder_') ||
-            customId.startsWith('noDriveLink_')
+            customId.startsWith('noDriveLink_') ||
+            customId.startsWith('undoNoDriveLink_')
         );
     },
 
@@ -724,9 +725,10 @@ module.exports = {
             return;
         }
 
-        // noDriveLink_<signupId> button
-        if (customId.startsWith('noDriveLink_')) {
+        // noDriveLink_<signupId> / undoNoDriveLink_<signupId> buttons
+        if (customId.startsWith('noDriveLink_') || customId.startsWith('undoNoDriveLink_')) {
             try {
+                const undo = customId.startsWith('undoNoDriveLink_');
                 const signupId = customId.split('_')[1];
                 let files = fs.readdirSync(dir_EventsActive);
                 let fileName = files.find(file => file.endsWith('_' + signupId + '.json'));
@@ -736,11 +738,21 @@ module.exports = {
                 }
 
                 let data = JSON.parse(fs.readFileSync(path.join(dir_EventsActive, fileName), 'utf8'));
-                data.createDriveDir = false;
+                data.createDriveDir = undo;
                 fs.writeFileSync(path.join(dir_EventsActive, fileName), JSON.stringify(data));
 
-                await interaction.update({ content: 'Google Drive-länk kommer **inte** skapas för denna spelning.', components: [] });
-                logActivity(getNickname(interaction) + " disabled Drive link for " + data.name);
+                const button = new ButtonBuilder()
+                    .setCustomId((undo ? 'noDriveLink_' : 'undoNoDriveLink_') + signupId)
+                    .setLabel(undo ? 'Skapa INTE Drive-länk' : 'Ångra')
+                    .setStyle(undo ? ButtonStyle.Danger : ButtonStyle.Secondary);
+
+                await interaction.update({
+                    content: undo
+                        ? 'Google Drive-länk **kommer** skapas för denna spelning.'
+                        : 'Google Drive-länk kommer **inte** skapas för denna spelning.',
+                    components: [new ActionRowBuilder().addComponents(button)]
+                });
+                logActivity(getNickname(interaction) + (undo ? " re-enabled" : " disabled") + " Drive link for " + data.name);
             } catch (error) {
                 logActivity("Error in noDriveLink button: " + error);
             }

@@ -1,7 +1,7 @@
 # Graph Report - .  (2026-12-08)
 
 ## Corpus Check
-- Large corpus: 225 files · ~206,928 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.
+- Large corpus: 225 files · ~206,994 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.
 
 ## Summary
 - 1260 nodes · 1968 edges · 107 communities detected

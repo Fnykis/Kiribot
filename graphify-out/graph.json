@@ -3277,7 +3277,7 @@
     {
       "label": "signup.js",
       "file_type": "code",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/buttons/signup.js",
+      "source_file": "src/interactions/buttons/signup.js",
       "source_location": "L1",
       "community": 0,
       "norm_label": "signup.js",
@@ -3286,7 +3286,7 @@
     {
       "label": "matches()",
       "file_type": "code",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/modals/signup.js",
+      "source_file": "src/interactions/modals/signup.js",
       "source_location": "L17",
       "community": 0,
       "norm_label": "matches()",
@@ -3295,7 +3295,7 @@
     {
       "label": "execute()",
       "file_type": "code",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/modals/signup.js",
+      "source_file": "src/interactions/modals/signup.js",
       "source_location": "L24",
       "community": 0,
       "norm_label": "execute()",
@@ -3511,7 +3511,7 @@
     {
       "label": "signup.js",
       "file_type": "code",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/modals/signup.js",
+      "source_file": "src/interactions/modals/signup.js",
       "source_location": "L1",
       "community": 0,
       "norm_label": "signup.js",
@@ -13472,36 +13472,36 @@
       "file_type": "code",
       "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/tests/services/arshjulDispatcher.test.js",
       "source_location": "L22",
-      "id": "arshjuldispatcher_test_fakethread",
       "community": 26,
-      "norm_label": "fakethread()"
+      "norm_label": "fakethread()",
+      "id": "arshjuldispatcher_test_fakethread"
     },
     {
       "label": "showSetup.js",
       "file_type": "code",
       "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/features/showSetup.js",
       "source_location": "L1",
-      "id": "src_features_showsetup_js",
       "community": 8,
-      "norm_label": "showsetup.js"
+      "norm_label": "showsetup.js",
+      "id": "src_features_showsetup_js"
     },
     {
       "label": "threadUtils.js",
       "file_type": "code",
       "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/utils/threadUtils.js",
       "source_location": "L1",
-      "id": "src_utils_threadutils_js",
       "community": 8,
-      "norm_label": "threadutils.js"
+      "norm_label": "threadutils.js",
+      "id": "src_utils_threadutils_js"
     },
     {
       "label": "addRoleToThreadSilently()",
       "file_type": "code",
       "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/utils/threadUtils.js",
       "source_location": "L6",
-      "id": "threadutils_addroletothreadsilently",
       "community": 8,
-      "norm_label": "addroletothreadsilently()"
+      "norm_label": "addroletothreadsilently()",
+      "id": "threadutils_addroletothreadsilently"
     }
   ],
   "links": [
@@ -20293,9 +20293,9 @@
       "weight": 1.0,
       "_src": "tests_services_arshjuldispatcher_test_js",
       "_tgt": "arshjuldispatcher_test_fakethread",
+      "confidence_score": 1.0,
       "source": "tests_services_arshjuldispatcher_test_js",
-      "target": "arshjuldispatcher_test_fakethread",
-      "confidence_score": 1.0
+      "target": "arshjuldispatcher_test_fakethread"
     },
     {
       "relation": "calls",
@@ -22844,7 +22844,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/buttons/signup.js",
+      "source_file": "src/interactions/buttons/signup.js",
       "source_location": "L19",
       "weight": 1.0,
       "_src": "src_interactions_buttons_signup_js",
@@ -22856,8 +22856,8 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/buttons/signup.js",
-      "source_location": "L38",
+      "source_file": "src/interactions/buttons/signup.js",
+      "source_location": "L39",
       "weight": 1.0,
       "_src": "src_interactions_buttons_signup_js",
       "_tgt": "signup_execute",
@@ -22868,11 +22868,11 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/modals/signup.js",
+      "source_file": "src/interactions/modals/signup.js",
       "source_location": "L17",
       "weight": 1.0,
-      "_src": "signup_matches",
-      "_tgt": "src_interactions_modals_signup_js",
+      "_src": "src_interactions_modals_signup_js",
+      "_tgt": "signup_matches",
       "confidence_score": 1.0,
       "source": "signup_matches",
       "target": "src_interactions_modals_signup_js"
@@ -22880,11 +22880,11 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/brummelisa/Grossisten/Code/Github/Kiribot/src/interactions/modals/signup.js",
+      "source_file": "src/interactions/modals/signup.js",
       "source_location": "L24",
       "weight": 1.0,
-      "_src": "signup_execute",
-      "_tgt": "src_interactions_modals_signup_js",
+      "_src": "src_interactions_modals_signup_js",
+      "_tgt": "signup_execute",
       "confidence_score": 1.0,
       "source": "signup_execute",
       "target": "src_interactions_modals_signup_js"
@@ -36565,9 +36565,9 @@
       "weight": 1.0,
       "_src": "showsetup_getsession",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_getsession",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36589,9 +36589,9 @@
       "weight": 1.0,
       "_src": "showsetup_expired",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_expired",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36637,9 +36637,9 @@
       "weight": 1.0,
       "_src": "showsetup_rhythmlist",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_rhythmlist",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36673,9 +36673,9 @@
       "weight": 1.0,
       "_src": "showsetup_mainview",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_mainview",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36697,9 +36697,9 @@
       "weight": 1.0,
       "_src": "showsetup_editlistview",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_editlistview",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36721,9 +36721,9 @@
       "weight": 1.0,
       "_src": "showsetup_editrhythmview",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_editrhythmview",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36757,9 +36757,9 @@
       "weight": 1.0,
       "_src": "showsetup_confirmview",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_confirmview",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36781,9 +36781,9 @@
       "weight": 1.0,
       "_src": "showsetup_yearmodal",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_yearmodal",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -36793,9 +36793,9 @@
       "weight": 1.0,
       "_src": "showsetup_executecommand",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_executecommand",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -36805,9 +36805,9 @@
       "weight": 1.0,
       "_src": "showsetup_matches",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_matches",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36865,9 +36865,9 @@
       "weight": 1.0,
       "_src": "showsetup_execute",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_execute",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -36913,9 +36913,9 @@
       "weight": 1.0,
       "_src": "showsetup_publish",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_publish",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -36925,9 +36925,9 @@
       "weight": 1.0,
       "_src": "showsetup_deletethreadcreatedmessages",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_deletethreadcreatedmessages",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -37021,9 +37021,9 @@
       "weight": 1.0,
       "_src": "showsetup_restorepermissions",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_restorepermissions",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -37033,9 +37033,9 @@
       "weight": 1.0,
       "_src": "showsetup_addroletothread",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_addroletothread",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -37057,9 +37057,9 @@
       "weight": 1.0,
       "_src": "showsetup_rhythmlistwithlinks",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_rhythmlistwithlinks",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "calls",
@@ -37081,9 +37081,9 @@
       "weight": 1.0,
       "_src": "showsetup_parselink",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_parselink",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -37093,9 +37093,9 @@
       "weight": 1.0,
       "_src": "showsetup_rhythmmodal",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_rhythmmodal",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -37105,9 +37105,9 @@
       "weight": 1.0,
       "_src": "showsetup_readrhythmmodal",
       "_tgt": "src_features_showsetup_js",
+      "confidence_score": 1.0,
       "source": "showsetup_readrhythmmodal",
-      "target": "src_features_showsetup_js",
-      "confidence_score": 1.0
+      "target": "src_features_showsetup_js"
     },
     {
       "relation": "contains",
@@ -37117,9 +37117,9 @@
       "weight": 1.0,
       "_src": "src_utils_threadutils_js",
       "_tgt": "threadutils_addroletothreadsilently",
+      "confidence_score": 1.0,
       "source": "src_utils_threadutils_js",
-      "target": "threadutils_addroletothreadsilently",
-      "confidence_score": 1.0
+      "target": "threadutils_addroletothreadsilently"
     }
   ],
   "hyperedges": []

@@ -70,7 +70,7 @@ module.exports = {
                     signupTime = correctedTime;
                 }
 
-                let contentReply = `${interaction.user} Spelningen skapad! Se #verktyg för att se detaljerade signup-listor.`;
+                let contentReply = `${interaction.user} **Spelningen skapad!** Se #verktyg för att se detaljerade signup-listor.`;
                 if (correctedDate == null) contentReply += '\n_Om du vill att datumet ska fungera i kalendern behöver formatet se ut såhär: DD/MM/YY_';
 
                 let signupDateAndTime = "";
@@ -144,7 +144,7 @@ module.exports = {
                     .addComponents(btn_noDrive);
 
                 await interaction.editReply({
-                    content: contentReply + "\n\nOm du **inte** vill att det skapas en Google Drive länk så klickar du på knappen nedan.\n-# Om du inte klickar knappen kommer en mapp och länk skapas.",
+                    content: contentReply + "\n\nOm du __**inte**__ vill att det skapas en Google Drive länk (t.ex. om signupen är ett möte eller städdag etc.) så klickar du på knappen nedan.\n-# Om du vill att en mapp och länk skapas så behöver du inte göra något mer.",
                     components: [row_noDrive]
                 });
 
