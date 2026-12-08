@@ -7,8 +7,26 @@ function fakeChannel(id, sends) {
         id,
         send: async payload => {
             sends.push({ channelId: id, payload });
+            const record = sends[sends.length - 1];
             return {
-                startThread: async opts => { sends[sends.length - 1].thread = opts; }
+                startThread: async opts => {
+                    record.thread = opts;
+                    record.threadMessages = [];
+                    return fakeThread(record.threadMessages);
+                }
+            };
+        }
+    };
+}
+
+function fakeThread(messages) {
+    return {
+        send: async payload => {
+            const m = { sent: payload, edits: [], deleted: false };
+            messages.push(m);
+            return {
+                edit: async p => { m.edits.push(p); },
+                delete: async () => { m.deleted = true; }
             };
         }
     };
@@ -48,6 +66,59 @@ test('posts to the role channel, mentions the role and opens a thread', async ()
     assert.strictEqual(h.sends[0].payload.content, '<@&r1>\nRing dem');
     assert.deepStrictEqual(h.sends[0].payload.allowedMentions, { parse: [], roles: ['r1'] });
     assert.deepStrictEqual(h.sends[0].thread, { name: 'Boka lokal' });
+});
+
+test('adds the role to the thread by silently editing a mention in, then deleting it', async () => {
+    const h = harness({ entries: [ENTRY] });
+    await h.dispatcher.tick();
+    const msgs = h.sends[0].threadMessages;
+    assert.strictEqual(msgs.length, 1);
+    assert.deepStrictEqual(msgs[0].sent, { content: 'Boka lokal', allowedMentions: { parse: [] } });
+    assert.deepStrictEqual(msgs[0].edits, [
+        { content: 'Boka lokal <@&r1>', allowedMentions: { parse: [], roles: ['r1'] } }
+    ]);
+    assert.strictEqual(msgs[0].deleted, true);
+});
+
+test('test mode does not add the role to the thread', async () => {
+    const h = harness({ entries: [ENTRY], live: false });
+    await h.dispatcher.tick();
+    assert.deepStrictEqual(h.sends[0].threadMessages, []);
+});
+
+test('a failure adding the role to the thread is logged and still marks sent', async () => {
+    const sends = [];
+    const marked = [];
+    const logs = [];
+    const dispatcher = createArshjulDispatcher({
+        client: {
+            channels: {
+                fetch: async id => ({
+                    id,
+                    send: async payload => {
+                        sends.push({ channelId: id, payload });
+                        return {
+                            startThread: async () => ({
+                                send: async () => { throw new Error('Missing Permissions'); }
+                            })
+                        };
+                    }
+                })
+            }
+        },
+        store: { listAll: async () => [{ ...ENTRY }], markSent: async (id, year) => { marked.push([id, year]); } },
+        resolveChannelId: async () => 'c1',
+        testChannelId: 'bot-test',
+        isLive: () => true,
+        sendHour: 8,
+        logger: (...args) => logs.push(args.join(' ')),
+        now: () => new Date('2026-03-03T09:00:00Z'),
+        sleep: async () => {}
+    });
+    await dispatcher.tick();
+    assert.strictEqual(sends.length, 1);
+    assert.deepStrictEqual(marked, [['e1', 2026]]);
+    assert.ok(logs.some(l => l.includes('adding role r1 to thread failed')), JSON.stringify(logs));
 });
 
 test('marks the year as sent', async () => {

@@ -1,6 +1,7 @@
 const {
     todayInStockholm, dueWindow, effectiveMonthDay, msUntilNextSendHour, shouldTickOnStart
 } = require('../utils/arshjulDates');
+const { addRoleToThreadSilently } = require('../utils/threadUtils');
 
 const CATCH_UP_DAYS = 2;
 const SEND_STAGGER_MS = 1000;
@@ -71,10 +72,22 @@ function createArshjulDispatcher({
 
         // The thread is the deliverable — a place the group discusses the thing. Its own
         // try/catch keeps a thread failure from being retried as a resend.
+        let thread;
         try {
-            await message.startThread({ name: entry.title });
+            thread = await message.startThread({ name: entry.title });
         } catch (err) {
             logger(`arshjul: thread creation failed for entry ${entry.id}:`, err.message);
+            return;
+        }
+
+        // The role ping above lives in the parent channel, so Discord adds nobody to the
+        // thread. Mention the role inside the thread (silently) to add the whole group.
+        // Test mode has no role mention, so there is nobody to add.
+        if (!live) return;
+        try {
+            await addRoleToThreadSilently(thread, entry.roleId, { text: entry.title, sleep });
+        } catch (err) {
+            logger(`arshjul: adding role ${entry.roleId} to thread failed for entry ${entry.id}:`, err.message);
         }
     }
 
