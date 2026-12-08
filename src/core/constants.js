@@ -20,6 +20,7 @@ const ch_Nyckellista = '1437452414679519387';			// The channel nyckellista
 const ch_PrivataMeddelanden = '1416019629993627750';	// The channel personliga-meddelanden (renamed from privata-meddelanden, same ID)
 const ch_GruppMedia = '1139446284965654529';			// The channel grupp media
 const ch_BotTest = '1231042885411930253';
+const ch_Show = '1576994543771975841';                 // The channel for "Skapa årets show" rhythm threads
 const ch_LineupVoice = '1504053251233021982';      // The voice channel "lineup"
 const activity_Lineup = '1503873080961794068';     // Embedded App ID for the lineup Activity
 
@@ -53,6 +54,7 @@ module.exports = {
 	ch_PrivataMeddelanden,
 	ch_BotTest,
 	ch_GruppMedia,
+	ch_Show,
 	ch_LineupVoice,
 	activity_Lineup,
 	cat_Arbetsgrupper,

@@ -1,123 +1,122 @@
-# Graph Report - .  (2026-11-04)
+# Graph Report - .  (2026-11-30)
 
 ## Corpus Check
-- Large corpus: 223 files · ~203,837 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.
+- Large corpus: 224 files · ~206,447 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.
 
 ## Summary
-- 1240 nodes · 1918 edges · 109 communities detected
-- Extraction: 74% EXTRACTED · 26% INFERRED · 0% AMBIGUOUS · INFERRED: 493 edges (avg confidence: 0.78)
+- 1269 nodes · 1999 edges · 108 communities detected
+- Extraction: 75% EXTRACTED · 25% INFERRED · 0% AMBIGUOUS · INFERRED: 495 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Core Bot Command Flow|Core Bot Command Flow]]
-- [[_COMMUNITY_Auth Middleware & Sidebar|Auth Middleware & Sidebar]]
-- [[_COMMUNITY_Lineup Canvas & Debug|Lineup Canvas & Debug]]
-- [[_COMMUNITY_Yearwheel API Client|Yearwheel API Client]]
-- [[_COMMUNITY_Voice Mute & Design|Voice Mute & Design]]
-- [[_COMMUNITY_Arshjul Dispatch Tick|Arshjul Dispatch Tick]]
-- [[_COMMUNITY_Activity Deploy & Verification|Activity Deploy & Verification]]
-- [[_COMMUNITY_Project Rules & Memory|Project Rules & Memory]]
-- [[_COMMUNITY_Drag Bug Reports|Drag Bug Reports]]
-- [[_COMMUNITY_Lineup API Surface|Lineup API Surface]]
-- [[_COMMUNITY_Event Archive Utilities|Event Archive Utilities]]
-- [[_COMMUNITY_Mobile Canvas Gestures|Mobile Canvas Gestures]]
-- [[_COMMUNITY_Interaction Routing & Logging|Interaction Routing & Logging]]
-- [[_COMMUNITY_Event Note Cleanup Design|Event Note Cleanup Design]]
-- [[_COMMUNITY_Frontend Dev Data|Frontend Dev Data]]
-- [[_COMMUNITY_Lineup Architecture Notes|Lineup Architecture Notes]]
-- [[_COMMUNITY_Service Test Suites|Service Test Suites]]
-- [[_COMMUNITY_Stockholm Date Helpers|Stockholm Date Helpers]]
-- [[_COMMUNITY_Event Log Writers|Event Log Writers]]
-- [[_COMMUNITY_Activity Invite Service|Activity Invite Service]]
-- [[_COMMUNITY_Fika Reminder Command|Fika Reminder Command]]
-- [[_COMMUNITY_Voice Control Icons|Voice Control Icons]]
-- [[_COMMUNITY_Member Groups Service|Member Groups Service]]
-- [[_COMMUNITY_Sidebar Dirty State|Sidebar Dirty State]]
-- [[_COMMUNITY_Show Signups Button|Show Signups Button]]
-- [[_COMMUNITY_Member Status Service|Member Status Service]]
-- [[_COMMUNITY_Lineup Invite Panel|Lineup Invite Panel]]
-- [[_COMMUNITY_Arshjul Milestone Plans|Arshjul Milestone Plans]]
-- [[_COMMUNITY_Nickname Helper Rule|Nickname Helper Rule]]
-- [[_COMMUNITY_Dispatcher Design|Dispatcher Design]]
-- [[_COMMUNITY_CORS Tests|CORS Tests]]
-- [[_COMMUNITY_Arshjul Dispatcher Module|Arshjul Dispatcher Module]]
-- [[_COMMUNITY_Live-Impact Rules|Live-Impact Rules]]
-- [[_COMMUNITY_Member Status Notify|Member Status Notify]]
-- [[_COMMUNITY_Event Thread Feature|Event Thread Feature]]
-- [[_COMMUNITY_Arshjul Store Tasks|Arshjul Store Tasks]]
-- [[_COMMUNITY_Wheel Page Realtime|Wheel Page Realtime]]
-- [[_COMMUNITY_Lineup Planner Docs|Lineup Planner Docs]]
-- [[_COMMUNITY_Web Session Cookies|Web Session Cookies]]
-- [[_COMMUNITY_Live Server Flagging|Live Server Flagging]]
-- [[_COMMUNITY_Nickname Fallback|Nickname Fallback]]
-- [[_COMMUNITY_Fika List (Google Sheets Sync)|Fika List (Google Sheets Sync)]]
-- [[_COMMUNITY_Task 5 Member Group Resolution (memberG|Task 5: Member Group Resolution (memberG]]
-- [[_COMMUNITY_Task 14 Discord Panel Button (arshjulPa|Task 14: Discord Panel Button (arshjulPa]]
-- [[_COMMUNITY_Task 9 Wheel Route and Access Gate|Task 9: Wheel Route and Access Gate]]
-- [[_COMMUNITY_Flat Write Model + Audit Log Rationale|Flat Write Model + Audit Log Rationale]]
-- [[_COMMUNITY_Task 10 Wire Web API into Express|Task 10: Wire Web API into Express]]
-- [[_COMMUNITY_Test-Channel Gate (arshjulLive)|Test-Channel Gate (arshjulLive)]]
-- [[_COMMUNITY_arshjul.json Drive Backup Gap Risk|arshjul.json Drive Backup Gap Risk]]
-- [[_COMMUNITY_modal_namn nickname handler|modal_namn nickname handler]]
-- [[_COMMUNITY_modal_addSection handler|modal_addSection handler]]
-- [[_COMMUNITY_modal_editSection- handler|modal_editSection- handler]]
-- [[_COMMUNITY_oneTimeFunction.js active implementation|oneTimeFunction.js active implementation]]
-- [[_COMMUNITY_MAX_TITLE_LENGTH constant|MAX_TITLE_LENGTH constant]]
-- [[_COMMUNITY_Rationale 1500-char body limit leaves h|Rationale: 1500-char body limit leaves h]]
-- [[_COMMUNITY_findEventThread stub (featureseventThre|findEventThread stub (features/eventThre]]
-- [[_COMMUNITY_getNickname  getMemberNickname tests|getNickname / getMemberNickname tests]]
-- [[_COMMUNITY_parseCookies  serializeCookie tests|parseCookies / serializeCookie tests]]
-- [[_COMMUNITY_ttlCache Test Suite|ttlCache Test Suite]]
-- [[_COMMUNITY_Concert Line-up Planner Overview|Concert Line-up Planner Overview]]
-- [[_COMMUNITY_GET apime Route|GET /api/me Route]]
-- [[_COMMUNITY_Task 1 Cookie ParseSerialize|Task 1: Cookie Parse/Serialize]]
-- [[_COMMUNITY_Task 2 Signed Session Tokens (webSessio|Task 2: Signed Session Tokens (webSessio]]
-- [[_COMMUNITY_Task 3 webAuth Middleware|Task 3: webAuth Middleware]]
-- [[_COMMUNITY_Task 4 Per-Call Redirect URI in OAuth S|Task 4: Per-Call Redirect URI in OAuth S]]
-- [[_COMMUNITY_Task 7 Token and Logout Routes|Task 7: Token and Logout Routes]]
-- [[_COMMUNITY_Task 8 GET apiwebme Route|Task 8: GET /api/web/me Route]]
-- [[_COMMUNITY_Task 11 Frontend Project and API Client|Task 11: Frontend Project and API Client]]
-- [[_COMMUNITY_Task 15 End-to-End Verification|Task 15: End-to-End Verification]]
-- [[_COMMUNITY_Task 1 EuropeStockholm Date Utilities|Task 1: Europe/Stockholm Date Utilities]]
-- [[_COMMUNITY_Task 2 Entry Input Validation|Task 2: Entry Input Validation]]
-- [[_COMMUNITY_Task 5 Role→Channel Resolution|Task 5: Role→Channel Resolution]]
-- [[_COMMUNITY_Task 14 apiPatchapiDelete|Task 14: apiPatch/apiDelete]]
-- [[_COMMUNITY_Task 16 Month GroupingBannerModerator|Task 16: Month Grouping/Banner/Moderator]]
-- [[_COMMUNITY_Task 17 Entry Form + CRUD Wiring|Task 17: Entry Form + CRUD Wiring]]
-- [[_COMMUNITY_Task 18 Full Verification|Task 18: Full Verification]]
-- [[_COMMUNITY_Lineup Data Model (event.lineup array)|Lineup Data Model (event.lineup array)]]
-- [[_COMMUNITY_Milestone Plan M0-M6|Milestone Plan M0-M6]]
-- [[_COMMUNITY_CybranceeCloudflare Architecture|Cybrancee/Cloudflare Architecture]]
-- [[_COMMUNITY_Placement Model (Pattern B - placed bool|Placement Model (Pattern B - placed bool]]
-- [[_COMMUNITY_mergeRoster Function Contract|mergeRoster Function Contract]]
-- [[_COMMUNITY_lineupStore.js Module Contract|lineupStore.js Module Contract]]
-- [[_COMMUNITY_Text Selectable During Drag Bug|Text Selectable During Drag Bug]]
-- [[_COMMUNITY_Mobile Redesign Lineup Planner Design|Mobile Redesign Lineup Planner Design]]
-- [[_COMMUNITY_Finger Arbitration Gesture Model|Finger Arbitration Gesture Model]]
-- [[_COMMUNITY_Drawer Sliver Model|Drawer Sliver Model]]
-- [[_COMMUNITY_Lineup Prompt Timeout + No-Join Re-hide|Lineup Prompt Timeout + No-Join Re-hide ]]
-- [[_COMMUNITY_Drop 3x Zoom-In Decision|Drop 3x Zoom-In Decision]]
-- [[_COMMUNITY_Role Resolution by Color|Role Resolution by Color]]
-- [[_COMMUNITY_Two Levels of Access Control|Two Levels of Access Control]]
-- [[_COMMUNITY_arshjul.json Data Model|arshjul.json Data Model]]
-- [[_COMMUNITY_Årshjul Deploy Status Doc|Årshjul Deploy Status Doc]]
-- [[_COMMUNITY_Dot-Swap GhostLine Logic|Dot-Swap Ghost/Line Logic]]
-- [[_COMMUNITY_setMestre (dev)|setMestre (dev)]]
-- [[_COMMUNITY_setMute (dev stub)|setMute (dev stub)]]
-- [[_COMMUNITY_leaveVoice (dev stub)|leaveVoice (dev stub)]]
-- [[_COMMUNITY_isInSignups|isInSignups]]
-- [[_COMMUNITY_state selectedIds gettersetterclear|state: selectedIds getter/setter/clear]]
-- [[_COMMUNITY_Channelrolecategory ID constants|Channel/role/category ID constants]]
-- [[_COMMUNITY_stop|stop]]
-- [[_COMMUNITY_findEventFile|findEventFile]]
-- [[_COMMUNITY_loadEvent|loadEvent]]
-- [[_COMMUNITY_byColor|byColor]]
-- [[_COMMUNITY_exchangeCode|exchangeCode]]
-- [[_COMMUNITY_requiredFields state (getset)|requiredFields state (get/set)]]
-- [[_COMMUNITY_permissionSettings state (getset)|permissionSettings state (get/set)]]
-- [[_COMMUNITY_previousFikaData state (getset)|previousFikaData state (get/set)]]
-- [[_COMMUNITY_scheduleReplyDeletion tests|scheduleReplyDeletion tests]]
-- [[_COMMUNITY_STATE_KEY sessionStorage key|STATE_KEY sessionStorage key]]
+- [[_COMMUNITY_Community 0|Community 0]]
+- [[_COMMUNITY_Community 1|Community 1]]
+- [[_COMMUNITY_Community 2|Community 2]]
+- [[_COMMUNITY_Community 3|Community 3]]
+- [[_COMMUNITY_Community 4|Community 4]]
+- [[_COMMUNITY_Community 5|Community 5]]
+- [[_COMMUNITY_Community 6|Community 6]]
+- [[_COMMUNITY_Community 7|Community 7]]
+- [[_COMMUNITY_Community 8|Community 8]]
+- [[_COMMUNITY_Community 9|Community 9]]
+- [[_COMMUNITY_Community 10|Community 10]]
+- [[_COMMUNITY_Community 11|Community 11]]
+- [[_COMMUNITY_Community 12|Community 12]]
+- [[_COMMUNITY_Community 13|Community 13]]
+- [[_COMMUNITY_Community 14|Community 14]]
+- [[_COMMUNITY_Community 15|Community 15]]
+- [[_COMMUNITY_Community 16|Community 16]]
+- [[_COMMUNITY_Community 17|Community 17]]
+- [[_COMMUNITY_Community 18|Community 18]]
+- [[_COMMUNITY_Community 19|Community 19]]
+- [[_COMMUNITY_Community 20|Community 20]]
+- [[_COMMUNITY_Community 21|Community 21]]
+- [[_COMMUNITY_Community 22|Community 22]]
+- [[_COMMUNITY_Community 23|Community 23]]
+- [[_COMMUNITY_Community 24|Community 24]]
+- [[_COMMUNITY_Community 25|Community 25]]
+- [[_COMMUNITY_Community 26|Community 26]]
+- [[_COMMUNITY_Community 28|Community 28]]
+- [[_COMMUNITY_Community 29|Community 29]]
+- [[_COMMUNITY_Community 30|Community 30]]
+- [[_COMMUNITY_Community 31|Community 31]]
+- [[_COMMUNITY_Community 38|Community 38]]
+- [[_COMMUNITY_Community 39|Community 39]]
+- [[_COMMUNITY_Community 44|Community 44]]
+- [[_COMMUNITY_Community 45|Community 45]]
+- [[_COMMUNITY_Community 46|Community 46]]
+- [[_COMMUNITY_Community 47|Community 47]]
+- [[_COMMUNITY_Community 48|Community 48]]
+- [[_COMMUNITY_Community 49|Community 49]]
+- [[_COMMUNITY_Community 50|Community 50]]
+- [[_COMMUNITY_Community 67|Community 67]]
+- [[_COMMUNITY_Community 68|Community 68]]
+- [[_COMMUNITY_Community 69|Community 69]]
+- [[_COMMUNITY_Community 70|Community 70]]
+- [[_COMMUNITY_Community 71|Community 71]]
+- [[_COMMUNITY_Community 72|Community 72]]
+- [[_COMMUNITY_Community 73|Community 73]]
+- [[_COMMUNITY_Community 74|Community 74]]
+- [[_COMMUNITY_Community 75|Community 75]]
+- [[_COMMUNITY_Community 76|Community 76]]
+- [[_COMMUNITY_Community 77|Community 77]]
+- [[_COMMUNITY_Community 78|Community 78]]
+- [[_COMMUNITY_Community 79|Community 79]]
+- [[_COMMUNITY_Community 80|Community 80]]
+- [[_COMMUNITY_Community 81|Community 81]]
+- [[_COMMUNITY_Community 82|Community 82]]
+- [[_COMMUNITY_Community 83|Community 83]]
+- [[_COMMUNITY_Community 84|Community 84]]
+- [[_COMMUNITY_Community 107|Community 107]]
+- [[_COMMUNITY_Community 108|Community 108]]
+- [[_COMMUNITY_Community 109|Community 109]]
+- [[_COMMUNITY_Community 110|Community 110]]
+- [[_COMMUNITY_Community 111|Community 111]]
+- [[_COMMUNITY_Community 112|Community 112]]
+- [[_COMMUNITY_Community 113|Community 113]]
+- [[_COMMUNITY_Community 114|Community 114]]
+- [[_COMMUNITY_Community 115|Community 115]]
+- [[_COMMUNITY_Community 116|Community 116]]
+- [[_COMMUNITY_Community 117|Community 117]]
+- [[_COMMUNITY_Community 118|Community 118]]
+- [[_COMMUNITY_Community 119|Community 119]]
+- [[_COMMUNITY_Community 120|Community 120]]
+- [[_COMMUNITY_Community 121|Community 121]]
+- [[_COMMUNITY_Community 122|Community 122]]
+- [[_COMMUNITY_Community 123|Community 123]]
+- [[_COMMUNITY_Community 124|Community 124]]
+- [[_COMMUNITY_Community 125|Community 125]]
+- [[_COMMUNITY_Community 126|Community 126]]
+- [[_COMMUNITY_Community 127|Community 127]]
+- [[_COMMUNITY_Community 128|Community 128]]
+- [[_COMMUNITY_Community 129|Community 129]]
+- [[_COMMUNITY_Community 130|Community 130]]
+- [[_COMMUNITY_Community 131|Community 131]]
+- [[_COMMUNITY_Community 132|Community 132]]
+- [[_COMMUNITY_Community 133|Community 133]]
+- [[_COMMUNITY_Community 134|Community 134]]
+- [[_COMMUNITY_Community 135|Community 135]]
+- [[_COMMUNITY_Community 136|Community 136]]
+- [[_COMMUNITY_Community 137|Community 137]]
+- [[_COMMUNITY_Community 138|Community 138]]
+- [[_COMMUNITY_Community 139|Community 139]]
+- [[_COMMUNITY_Community 140|Community 140]]
+- [[_COMMUNITY_Community 141|Community 141]]
+- [[_COMMUNITY_Community 142|Community 142]]
+- [[_COMMUNITY_Community 143|Community 143]]
+- [[_COMMUNITY_Community 144|Community 144]]
+- [[_COMMUNITY_Community 145|Community 145]]
+- [[_COMMUNITY_Community 146|Community 146]]
+- [[_COMMUNITY_Community 147|Community 147]]
+- [[_COMMUNITY_Community 148|Community 148]]
+- [[_COMMUNITY_Community 149|Community 149]]
+- [[_COMMUNITY_Community 150|Community 150]]
+- [[_COMMUNITY_Community 151|Community 151]]
+- [[_COMMUNITY_Community 152|Community 152]]
+- [[_COMMUNITY_Community 153|Community 153]]
+- [[_COMMUNITY_Community 154|Community 154]]
+- [[_COMMUNITY_Community 155|Community 155]]
+- [[_COMMUNITY_Community 156|Community 156]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `logActivity()` - 64 edges
@@ -143,445 +142,437 @@
 - `renderStage()` --implements--> `Instrument Name Inside Dot Feature`  [INFERRED]
   /Users/brummelisa/Grossisten/Code/Github/Kiribot/frontend/src/canvas/stage.js → docs/superpowers/specs/2026-05-14-lineup-planner-m5-issues.md
 
-## Hyperedges (group relationships)
-- **Signup note expiry flow** — 2026_11_04_event_note_cleanup_design_archivedat, 2026_11_04_event_note_cleanup_design_stripexpirednotes, 2026_11_04_event_note_cleanup_design_cleanupeventnotes, 2026_11_04_event_note_cleanup_design_dailytasks_schedule [EXTRACTED 0.95]
-- **Privacy policy publication blockers** — todo_delete_member_data_on_leave, todo_delete_signup_notes_after_events, todo_document_historical_event_retention, todo_make_dietary_data_consent_valid [EXTRACTED 0.95]
-
 ## Communities
 
-### Community 0 - "Core Bot Command Flow"
-Cohesion: 0.03
-Nodes (107): restPost(), get(), createAuth(), postCalendar(), postSignupButtons(), createConcertsRoute(), Concerts list route tests, cleanupOldLogs (+99 more)
+### Community 0 - "Community 0"
+Cohesion: 0.04
+Nodes (91): restPost(), get(), createAuth(), postCalendar(), postSignupButtons(), cleanupOldLogs, checkDateFormat(), push() (+83 more)
 
-### Community 1 - "Auth Middleware & Sidebar"
+### Community 1 - "Community 1"
 Cohesion: 0.03
-Nodes (76): createAuthMiddleware(), Discord bearer-token auth middleware tests, computeAvailable(), renderAvailable(), sidebar/available.js test suite, parseCookies(), serializeCookie(), CORS/web-session Express integration tests (+68 more)
+Nodes (73): computeAvailable(), renderAvailable(), sidebar/available.js test suite, ensurePanel(), installDebugOverlay(), render(), toggle(), toggleDebugOverlay() (+65 more)
 
-### Community 2 - "Lineup Canvas & Debug"
+### Community 2 - "Community 2"
 Cohesion: 0.03
-Nodes (68): ensurePanel(), installDebugOverlay(), render(), toggle(), toggleDebugOverlay(), POST /api/voice/leave route, POST /api/voice/mute route, applyPipLayout() (+60 more)
+Nodes (69): createAuthMiddleware(), Discord bearer-token auth middleware tests, parseCookies(), serializeCookie(), CORS/web-session Express integration tests, withoutSignupNotes(), Rationale: role-ping spam mitigation via rate limit, arshjulWriteLimiter rate limit config (+61 more)
 
-### Community 3 - "Yearwheel API Client"
+### Community 3 - "Community 3"
+Cohesion: 0.04
+Nodes (81): archiveEventFile (src/utils/eventArchive.js), Known gap: unparseable dates never archive, notes stay active, Anti-goal: never lose event data other than note, archivedAt ISO timestamp, cleanupEventNotes (src/services/eventNoteCleanup.js), Schedule via dailyTasks in src/events/ready.js, Signup Note Cleanup Design, Event date fallback for pre-change archives (+73 more)
+
+### Community 4 - "Community 4"
 Cohesion: 0.06
 Nodes (59): API_BASE (VITE_API_BASE env constant), apiDelete(), ApiError, apiGet(), apiPatch(), apiPost(), fail(), handle() (+51 more)
 
-### Community 4 - "Voice Mute & Design"
+### Community 5 - "Community 5"
 Cohesion: 0.03
 Nodes (71): muteToggle.js (Frontend Round Button), POST /api/voice/mute Route, voiceStateUpdate Auto-Mute/Unmute Handler, JSON File Concurrency Risk (Rationale), Carnivalesco CSS Design Tokens, Dot Gradient Fill + Glow (stage.js), Righteous/Poppins Typography, dataSource.js / devData.js Branch Pattern (+63 more)
 
-### Community 5 - "Arshjul Dispatch Tick"
+### Community 6 - "Community 6"
 Cohesion: 0.04
 Nodes (48): isRealMonthDay(), channelFor, fetchChannel, runTick, safeTick, scheduleNext, send (dispatch entry), start (+40 more)
 
-### Community 6 - "Activity Deploy & Verification"
-Cohesion: 0.06
-Nodes (56): Discord App Verification, Rationale: Ask Discord Before Identity Check, Cloudflare Pages Auto-Deploy on Push, Cybrancee FTP Upload and Bot Restart, Discord Developer Support and OAuth2 Sources, Kiriaka Lineup Activity Launch Guide, Optional Server-Side Lock to Kiriaka (not built), Harmonian Role API Gate (403) (+48 more)
+### Community 7 - "Community 7"
+Cohesion: 0.08
+Nodes (36): createConcertsRoute(), Concerts list route tests, formatTimeInput(), parseEventDate(), parseSwedishTime(), append(), deleteEventLog(), getLogPath() (+28 more)
 
-### Community 7 - "Project Rules & Memory"
+### Community 8 - "Community 8"
 Cohesion: 0.06
 Nodes (50): src/routes/api/*.js, auto-memory (MEMORY.md), Rationale: SessionStart hook sets caveman full, not ultra, caveman:caveman skill (args: ultra), Rule: caveman ultra first action of every conversation, Commands: npm start, npm run register, frontend dev, vitest, frontend/src/dataSource.js (dev/prod branch), frontend/src/devData.js (dev adapter) (+42 more)
 
-### Community 8 - "Drag Bug Reports"
+### Community 9 - "Community 9"
 Cohesion: 0.09
 Nodes (36): Dot Jump on Drag Start Bug, Sidebar Drag Ghost Invisible Bug, Grid Snap Feature Request, Instrument Name Inside Dot Feature, Poll Update Yanks Dragged Dot Bug, Poll Aborts Sidebar Drag Bug, Optimistic-Then-Persist Rationale, Radial Menu Drum Flyout UI Design (+28 more)
 
-### Community 9 - "Lineup API Surface"
+### Community 10 - "Community 10"
 Cohesion: 0.11
 Nodes (29): API Surface (/api/lineup/*), “Ställ upp alla” Feature Request, GET /api/instruments Endpoint Design, Dot Instrument Change Design, getWithQuery(), handleResponse(), post(), postBlob() (+21 more)
 
-### Community 10 - "Event Archive Utilities"
+### Community 11 - "Community 11"
 Cohesion: 0.1
 Nodes (22): archiveEventFile(), stampArchivedAt(), log(), makeTmpDir(), setup(), writeJsonAtomic(), cleanupEventNotes(), countNotes() (+14 more)
 
-### Community 11 - "Mobile Canvas Gestures"
+### Community 12 - "Community 12"
 Cohesion: 0.14
 Nodes (27): dvh-in-Discord-iframe Rationale, Transform Wrapper Approach A (Pan/Zoom), Fit-Width/Fit-Height Geometry, Mobile Canvas Pan+Zoom Design, Mobile Canvas Pan+Zoom Implementation Plan, Module-Level _gestures Scope Rationale, Task 1: Dynamic Zoom Bounds in viewport.js, Task 2: fitToWidth/refit Helpers (+19 more)
 
-### Community 12 - "Interaction Routing & Logging"
+### Community 13 - "Community 13"
 Cohesion: 0.13
-Nodes (19): execute (/info command), Discord Client singleton, logActivity, register(), execute(), loadOneTimeFunction(), execute (InteractionCreate router), handleChangeSignup (+11 more)
+Nodes (19): execute (/info command), Discord Client singleton, logActivity, register(), execute(), loadOneTimeFunction(), execute(), handleChangeSignup() (+11 more)
 
-### Community 13 - "Event Note Cleanup Design"
-Cohesion: 0.12
-Nodes (25): archiveEventFile (src/utils/eventArchive.js), Known gap: unparseable dates never archive, notes stay active, Anti-goal: never lose event data other than note, archivedAt ISO timestamp, cleanupEventNotes (src/services/eventNoteCleanup.js), Schedule via dailyTasks in src/events/ready.js, Signup Note Cleanup Design, Event date fallback for pre-change archives (+17 more)
+### Community 14 - "Community 14"
+Cohesion: 0.25
+Nodes (20): addRoleToThread(), confirmView(), deleteThreadCreatedMessages(), editListView(), editRhythmView(), execute(), executeCommand(), expired() (+12 more)
 
-### Community 14 - "Frontend Dev Data"
+### Community 15 - "Community 15"
 Cohesion: 0.1
 Nodes (15): changeInstrument (dev), createDevData(), getConcerts (dev), getInstruments (dev), getMembers (dev), getState (dev), move (dev), parseEventDate() (+7 more)
 
-### Community 15 - "Lineup Architecture Notes"
+### Community 16 - "Community 16"
 Cohesion: 0.11
 Nodes (18): Three-Component Architecture (App Idea), Core Data Flow (App Idea), Message Parsing Fragility (Rationale), Mixed-Content/HTTPS Blocker (Rationale), Årshjul Backup On-Hold, Service-Account Storage Quota Root Cause, Shared Drive Migration Fix, Cloudflare Pages Frontend Hosting (+10 more)
 
-### Community 16 - "Service Test Suites"
+### Community 17 - "Community 17"
 Cohesion: 0.16
 Nodes (19): createActivityInviteService tests, dueWindow tests, isRealMonthDay tests, createArshjulDispatcher tests, validateEntryInput tests, createArshjulStore tests, findFikaEntry / fikaReminderLeadDays tests, scheduleRevoke / cancelRevoke tests (+11 more)
 
-### Community 17 - "Stockholm Date Helpers"
+### Community 18 - "Community 18"
 Cohesion: 0.24
 Nodes (12): clockInStockholm(), dueWindow(), effectiveMonthDay(), hourInStockholm(), isAheadOfToday(), isLeapYear(), msUntilNextSendHour(), pad() (+4 more)
 
-### Community 18 - "Event Log Writers"
-Cohesion: 0.5
-Nodes (11): append(), deleteEventLog(), getLogPath(), logArchived(), logCancelled(), logEventCreated(), logReminderSent(), logReopened() (+3 more)
-
-### Community 19 - "Activity Invite Service"
+### Community 19 - "Community 19"
 Cohesion: 0.31
 Nodes (5): createActivityInviteService(), execute(), cancelRevoke(), scheduleReplyDeletion(), scheduleRevoke()
 
-### Community 20 - "Fika Reminder Command"
+### Community 20 - "Community 20"
 Cohesion: 0.46
 Nodes (6): buildFooter(), capitalize(), execute(), getEligibleMembers(), getMessageBudget(), matches()
 
-### Community 21 - "Voice Control Icons"
+### Community 21 - "Community 21"
 Cohesion: 0.57
 Nodes (6): line(), micOffIcon(), micOnIcon(), path(), rect(), svg()
 
-### Community 22 - "Member Groups Service"
-Cohesion: 0.33
-Nodes (3): createMemberGroupsService(), noCache(), service()
-
-### Community 23 - "Sidebar Dirty State"
-Cohesion: 0.38
-Nodes (4): isOpen(), open(), rowFor(), toggleFor()
-
-### Community 24 - "Show Signups Button"
-Cohesion: 0.48
-Nodes (5): execute(), formatEventDate(), getResponseLabels(), getSignupMessageLink(), getUserReplyFromEvent()
-
-### Community 25 - "Member Status Service"
+### Community 22 - "Community 22"
 Cohesion: 0.29
 Nodes (2): createMemberStatusService(), service()
 
-### Community 26 - "Lineup Invite Panel"
+### Community 23 - "Community 23"
+Cohesion: 0.38
+Nodes (4): isOpen(), open(), rowFor(), toggleFor()
+
+### Community 24 - "Community 24"
 Cohesion: 0.33
 Nodes (6): activityInvite Service (Embedded App Invite), btn_lineup_invite Handler, permissions.json Feature Gate, Signupverktyg Panel, Entry Generator (Invite Component), Auto-Mute Activity User Journey
 
-### Community 27 - "Arshjul Milestone Plans"
+### Community 25 - "Community 25"
 Cohesion: 0.33
 Nodes (7): Årshjul Web App Design, Additive Tunnel Hostname Rationale, Årshjul Milestone 1 Implementation Plan, Årshjul Milestone 2 Design, Task 10: Origin Allowlist Middleware, Årshjul Milestone 2 Implementation Plan, btn_arshjul Wired into #verktyg Message
 
-### Community 29 - "Nickname Helper Rule"
+### Community 26 - "Community 26"
+Cohesion: 0.6
+Nodes (5): closeManualAdd(), openManualAdd(), renderInstrumentPicker(), renderResults(), sidebar/manualAdd.js test suite
+
+### Community 28 - "Community 28"
 Cohesion: 0.33
 Nodes (3): Rule: Use Nickname Helpers, postYourProfile(), verktygSignup()
 
-### Community 30 - "Dispatcher Design"
+### Community 29 - "Community 29"
 Cohesion: 0.33
 Nodes (6): Per-Clicker Revocation Scope Rationale, REVOKE_DELAY_MS Shared Timer Decision, Dispatcher Concept, Dispatcher Schedule & Tick Rules, Task 12: Dispatcher Tick, Send-Then-Mark Ordering Rationale
 
-### Community 31 - "CORS Tests"
+### Community 30 - "Community 30"
 Cohesion: 0.4
 Nodes (1): listen()
 
-### Community 32 - "Arshjul Dispatcher Module"
+### Community 31 - "Community 31"
 Cohesion: 0.4
 Nodes (2): createArshjulDispatcher(), harness()
 
-### Community 39 - "Live-Impact Rules"
+### Community 38 - "Community 38"
 Cohesion: 0.5
 Nodes (4): Rule: Report Non-Frontend File Changes, Rule: Flag Live Discord Server Impact, Moderator Tools Panel, README File Structure Overview
 
-### Community 40 - "Member Status Notify"
+### Community 39 - "Community 39"
 Cohesion: 0.5
 Nodes (4): buildMessage, findRoles, notifyMember (private thread), memberStatus.setMembersInactive
 
-### Community 45 - "Event Thread Feature"
+### Community 44 - "Community 44"
 Cohesion: 0.67
 Nodes (2): eventThreadUpdate(), Reminder System
 
-### Community 46 - "Arshjul Store Tasks"
+### Community 45 - "Community 45"
 Cohesion: 0.67
 Nodes (3): Task 6: Årshjul Store (Read Side), Re-fire Guard Rationale (sentYears), Task 3-4: Store Locked Writes/Update/Delete
 
-### Community 47 - "Wheel Page Realtime"
-Cohesion: 0.67
-Nodes (3): Polling-Only Realtime Rationale, Revocation-While-Open Handling, Task 13: Wheel Page with Revocation Handling
-
-### Community 48 - "Lineup Planner Docs"
-Cohesion: 0.67
-Nodes (3): Concert Line-up Planner Design Spec, Lineup Planner M3 Design, Lineup Planner M5 Issues & Design Notes
-
-### Community 49 - "Web Session Cookies"
+### Community 46 - "Community 46"
 Cohesion: 0.67
 Nodes (3): OAuth Session Cookie Auth Flow, Host-Only Cookie / Same-Site Rationale, Task 12: Landing Page (4 Session States)
 
-### Community 50 - "Live Server Flagging"
+### Community 47 - "Community 47"
+Cohesion: 0.67
+Nodes (3): Polling-Only Realtime Rationale, Revocation-While-Open Handling, Task 13: Wheel Page with Revocation Handling
+
+### Community 48 - "Community 48"
+Cohesion: 0.67
+Nodes (3): Concert Line-up Planner Design Spec, Lineup Planner M3 Design, Lineup Planner M5 Issues & Design Notes
+
+### Community 49 - "Community 49"
 Cohesion: 0.67
 Nodes (3): postArshjulPanel, Live server has real members always on, Flag live Discord server impact rule
 
-### Community 51 - "Nickname Fallback"
+### Community 50 - "Community 50"
 Cohesion: 0.67
 Nodes (3): src/utils/interactionUtils.js, Nickname-then-username fallback held in one place, Use nickname helpers rule
 
-### Community 68 - "Fika List (Google Sheets Sync)"
+### Community 67 - "Community 67"
 Cohesion: 1.0
 Nodes (1): Fika List (Google Sheets Sync)
 
-### Community 69 - "Task 5: Member Group Resolution (memberG"
+### Community 68 - "Community 68"
 Cohesion: 1.0
 Nodes (2): Task 5: Member Group Resolution (memberGroups), Task 6: listAllGroups + isModerator
 
-### Community 70 - "Task 14: Discord Panel Button (arshjulPa"
+### Community 69 - "Community 69"
 Cohesion: 1.0
 Nodes (2): Task 14: Discord Panel Button (arshjulPanel.js), arshjulPanel.js Approach Removed
 
-### Community 71 - "Task 9: Wheel Route and Access Gate"
+### Community 70 - "Community 70"
 Cohesion: 1.0
 Nodes (2): Task 9: Wheel Route and Access Gate, Task 8: GET Wheel hasChannel/viaModerator
 
-### Community 72 - "Flat Write Model + Audit Log Rationale"
+### Community 71 - "Community 71"
 Cohesion: 1.0
 Nodes (2): Flat Write Model + Audit Log Rationale, Task 9: Write Routes Create/Update/Delete
 
-### Community 73 - "Task 10: Wire Web API into Express"
+### Community 72 - "Community 72"
 Cohesion: 1.0
 Nodes (2): Task 10: Wire Web API into Express, Task 11: Wire Routes into Express
 
-### Community 74 - "Test-Channel Gate (arshjulLive)"
+### Community 73 - "Community 73"
 Cohesion: 1.0
 Nodes (2): Test-Channel Gate (arshjulLive), Task 13: Start Dispatcher / Config
 
-### Community 75 - "arshjul.json Drive Backup Gap Risk"
+### Community 74 - "Community 74"
 Cohesion: 1.0
 Nodes (2): arshjul.json Drive Backup Gap Risk, Drive Backup Known Gap (Deploy Note)
 
-### Community 76 - "modal_namn nickname handler"
+### Community 75 - "Community 75"
 Cohesion: 1.0
 Nodes (2): modal_namn nickname handler, modal_title nickname handler
 
-### Community 77 - "modal_addSection handler"
+### Community 76 - "Community 76"
 Cohesion: 1.0
 Nodes (2): modal_addSection handler, modal_addWorkgroup handler
 
-### Community 78 - "modal_editSection- handler"
+### Community 77 - "Community 77"
 Cohesion: 1.0
 Nodes (2): modal_editSection- handler, modal_editWorkgroup- handler
 
-### Community 79 - "oneTimeFunction.js active implementation"
+### Community 78 - "Community 78"
 Cohesion: 1.0
 Nodes (2): oneTimeFunction.js active implementation, oneTimeFunction.example.js template
 
-### Community 80 - "MAX_TITLE_LENGTH constant"
+### Community 79 - "Community 79"
 Cohesion: 1.0
 Nodes (2): MAX_TITLE_LENGTH constant, Rationale: 100-char title limit matches Discord thread-name limit
 
-### Community 81 - "Rationale: 1500-char body limit leaves h"
+### Community 80 - "Community 80"
 Cohesion: 1.0
 Nodes (2): Rationale: 1500-char body limit leaves headroom under Discord's 2000 limit, MAX_BODY_LENGTH constant
 
-### Community 82 - "findEventThread stub (features/eventThre"
+### Community 81 - "Community 81"
 Cohesion: 1.0
 Nodes (2): findEventThread stub (features/eventThread), processPassedEvent tests
 
-### Community 83 - "getNickname / getMemberNickname tests"
+### Community 82 - "Community 82"
 Cohesion: 1.0
 Nodes (2): getNickname / getMemberNickname tests, createMemberStatusService tests
 
-### Community 84 - "parseCookies / serializeCookie tests"
+### Community 83 - "Community 83"
 Cohesion: 1.0
 Nodes (2): parseCookies / serializeCookie tests, createWebSession tests
 
-### Community 85 - "ttlCache Test Suite"
+### Community 84 - "Community 84"
 Cohesion: 1.0
 Nodes (2): ttlCache Test Suite, createTtlCache (tested contract)
 
-### Community 108 - "Concert Line-up Planner Overview"
+### Community 107 - "Community 107"
 Cohesion: 1.0
 Nodes (1): Concert Line-up Planner Overview
 
-### Community 109 - "GET /api/me Route"
+### Community 108 - "Community 108"
 Cohesion: 1.0
 Nodes (1): GET /api/me Route
 
-### Community 110 - "Task 1: Cookie Parse/Serialize"
+### Community 109 - "Community 109"
 Cohesion: 1.0
 Nodes (1): Task 1: Cookie Parse/Serialize
 
-### Community 111 - "Task 2: Signed Session Tokens (webSessio"
+### Community 110 - "Community 110"
 Cohesion: 1.0
 Nodes (1): Task 2: Signed Session Tokens (webSession)
 
-### Community 112 - "Task 3: webAuth Middleware"
+### Community 111 - "Community 111"
 Cohesion: 1.0
 Nodes (1): Task 3: webAuth Middleware
 
-### Community 113 - "Task 4: Per-Call Redirect URI in OAuth S"
+### Community 112 - "Community 112"
 Cohesion: 1.0
 Nodes (1): Task 4: Per-Call Redirect URI in OAuth Service
 
-### Community 114 - "Task 7: Token and Logout Routes"
+### Community 113 - "Community 113"
 Cohesion: 1.0
 Nodes (1): Task 7: Token and Logout Routes
 
-### Community 115 - "Task 8: GET /api/web/me Route"
+### Community 114 - "Community 114"
 Cohesion: 1.0
 Nodes (1): Task 8: GET /api/web/me Route
 
-### Community 116 - "Task 11: Frontend Project and API Client"
+### Community 115 - "Community 115"
 Cohesion: 1.0
 Nodes (1): Task 11: Frontend Project and API Client
 
-### Community 117 - "Task 15: End-to-End Verification"
+### Community 116 - "Community 116"
 Cohesion: 1.0
 Nodes (1): Task 15: End-to-End Verification
 
-### Community 118 - "Task 1: Europe/Stockholm Date Utilities"
+### Community 117 - "Community 117"
 Cohesion: 1.0
 Nodes (1): Task 1: Europe/Stockholm Date Utilities
 
-### Community 119 - "Task 2: Entry Input Validation"
+### Community 118 - "Community 118"
 Cohesion: 1.0
 Nodes (1): Task 2: Entry Input Validation
 
-### Community 120 - "Task 5: Role→Channel Resolution"
+### Community 119 - "Community 119"
 Cohesion: 1.0
 Nodes (1): Task 5: Role→Channel Resolution
 
-### Community 121 - "Task 14: apiPatch/apiDelete"
+### Community 120 - "Community 120"
 Cohesion: 1.0
 Nodes (1): Task 14: apiPatch/apiDelete
 
-### Community 122 - "Task 16: Month Grouping/Banner/Moderator"
+### Community 121 - "Community 121"
 Cohesion: 1.0
 Nodes (1): Task 16: Month Grouping/Banner/Moderator Line
 
-### Community 123 - "Task 17: Entry Form + CRUD Wiring"
+### Community 122 - "Community 122"
 Cohesion: 1.0
 Nodes (1): Task 17: Entry Form + CRUD Wiring
 
-### Community 124 - "Task 18: Full Verification"
+### Community 123 - "Community 123"
 Cohesion: 1.0
 Nodes (1): Task 18: Full Verification
 
-### Community 125 - "Lineup Data Model (event.lineup array)"
+### Community 124 - "Community 124"
 Cohesion: 1.0
 Nodes (1): Lineup Data Model (event.lineup array)
 
-### Community 126 - "Milestone Plan M0-M6"
+### Community 125 - "Community 125"
 Cohesion: 1.0
 Nodes (1): Milestone Plan M0-M6
 
-### Community 127 - "Cybrancee/Cloudflare Architecture"
+### Community 126 - "Community 126"
 Cohesion: 1.0
 Nodes (1): Cybrancee/Cloudflare Architecture
 
-### Community 128 - "Placement Model (Pattern B - placed bool"
+### Community 127 - "Community 127"
 Cohesion: 1.0
 Nodes (1): Placement Model (Pattern B - placed boolean)
 
-### Community 129 - "mergeRoster Function Contract"
+### Community 128 - "Community 128"
 Cohesion: 1.0
 Nodes (1): mergeRoster Function Contract
 
-### Community 130 - "lineupStore.js Module Contract"
+### Community 129 - "Community 129"
 Cohesion: 1.0
 Nodes (1): lineupStore.js Module Contract
 
-### Community 131 - "Text Selectable During Drag Bug"
+### Community 130 - "Community 130"
 Cohesion: 1.0
 Nodes (1): Text Selectable During Drag Bug
 
-### Community 132 - "Mobile Redesign Lineup Planner Design"
+### Community 131 - "Community 131"
 Cohesion: 1.0
 Nodes (1): Mobile Redesign Lineup Planner Design
 
-### Community 133 - "Finger Arbitration Gesture Model"
+### Community 132 - "Community 132"
 Cohesion: 1.0
 Nodes (1): Finger Arbitration Gesture Model
 
-### Community 134 - "Drawer Sliver Model"
+### Community 133 - "Community 133"
 Cohesion: 1.0
 Nodes (1): Drawer Sliver Model
 
-### Community 135 - "Lineup Prompt Timeout + No-Join Re-hide "
+### Community 134 - "Community 134"
 Cohesion: 1.0
 Nodes (1): Lineup Prompt Timeout + No-Join Re-hide Design
 
-### Community 136 - "Drop 3x Zoom-In Decision"
+### Community 135 - "Community 135"
 Cohesion: 1.0
 Nodes (1): Drop 3x Zoom-In Decision
 
-### Community 137 - "Role Resolution by Color"
+### Community 136 - "Community 136"
 Cohesion: 1.0
 Nodes (1): Role Resolution by Color
 
-### Community 138 - "Two Levels of Access Control"
+### Community 137 - "Community 137"
 Cohesion: 1.0
 Nodes (1): Two Levels of Access Control
 
-### Community 139 - "arshjul.json Data Model"
+### Community 138 - "Community 138"
 Cohesion: 1.0
 Nodes (1): arshjul.json Data Model
 
-### Community 140 - "Årshjul Deploy Status Doc"
+### Community 139 - "Community 139"
 Cohesion: 1.0
 Nodes (1): Årshjul Deploy Status Doc
 
-### Community 141 - "Dot-Swap Ghost/Line Logic"
+### Community 140 - "Community 140"
 Cohesion: 1.0
 Nodes (1): Dot-Swap Ghost/Line Logic
 
-### Community 142 - "setMestre (dev)"
+### Community 141 - "Community 141"
 Cohesion: 1.0
 Nodes (1): setMestre (dev)
 
-### Community 143 - "setMute (dev stub)"
+### Community 142 - "Community 142"
 Cohesion: 1.0
 Nodes (1): setMute (dev stub)
 
-### Community 144 - "leaveVoice (dev stub)"
+### Community 143 - "Community 143"
 Cohesion: 1.0
 Nodes (1): leaveVoice (dev stub)
 
-### Community 145 - "isInSignups"
+### Community 144 - "Community 144"
 Cohesion: 1.0
 Nodes (1): isInSignups
 
-### Community 146 - "state: selectedIds getter/setter/clear"
+### Community 145 - "Community 145"
 Cohesion: 1.0
 Nodes (1): state: selectedIds getter/setter/clear
 
-### Community 147 - "Channel/role/category ID constants"
+### Community 146 - "Community 146"
 Cohesion: 1.0
 Nodes (1): Channel/role/category ID constants
 
-### Community 148 - "stop"
+### Community 147 - "Community 147"
 Cohesion: 1.0
 Nodes (1): stop
 
-### Community 149 - "findEventFile"
+### Community 148 - "Community 148"
 Cohesion: 1.0
 Nodes (1): findEventFile
 
-### Community 150 - "loadEvent"
+### Community 149 - "Community 149"
 Cohesion: 1.0
 Nodes (1): loadEvent
 
-### Community 151 - "byColor"
+### Community 150 - "Community 150"
 Cohesion: 1.0
 Nodes (1): byColor
 
-### Community 152 - "exchangeCode"
+### Community 151 - "Community 151"
 Cohesion: 1.0
 Nodes (1): exchangeCode
 
-### Community 153 - "requiredFields state (get/set)"
+### Community 152 - "Community 152"
 Cohesion: 1.0
 Nodes (1): requiredFields state (get/set)
 
-### Community 154 - "permissionSettings state (get/set)"
+### Community 153 - "Community 153"
 Cohesion: 1.0
 Nodes (1): permissionSettings state (get/set)
 
-### Community 155 - "previousFikaData state (get/set)"
+### Community 154 - "Community 154"
 Cohesion: 1.0
 Nodes (1): previousFikaData state (get/set)
 
-### Community 156 - "scheduleReplyDeletion tests"
+### Community 155 - "Community 155"
 Cohesion: 1.0
 Nodes (1): scheduleReplyDeletion tests
 
-### Community 157 - "STATE_KEY sessionStorage key"
+### Community 156 - "Community 156"
 Cohesion: 1.0
 Nodes (1): STATE_KEY sessionStorage key
 
@@ -600,149 +591,149 @@ Nodes (1): STATE_KEY sessionStorage key
 ## Knowledge Gaps
 - **242 isolated node(s):** `Rule: Flag Live Discord Server Impact`, `Rule: Use Nickname Helpers`, `Rule: Report Non-Frontend File Changes`, `Rule: Frontend Dev Mode Prod-First`, `permissions.json Feature Gate` (+237 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **Thin community `Member Status Service`** (7 nodes): `createMemberStatusService()`, `fakeClient()`, `fakeMember()`, `fakeThread()`, `service()`, `memberStatus.js`, `memberStatus.test.js`
+- **Thin community `Community 22`** (7 nodes): `createMemberStatusService()`, `fakeClient()`, `fakeMember()`, `fakeThread()`, `service()`, `memberStatus.js`, `memberStatus.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `CORS Tests`** (5 nodes): `listen()`, `listenAsync()`, `minClient()`, `minConfig()`, `cors.test.js`
+- **Thin community `Community 30`** (5 nodes): `listen()`, `listenAsync()`, `minClient()`, `minConfig()`, `cors.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Arshjul Dispatcher Module`** (5 nodes): `createArshjulDispatcher()`, `fakeChannel()`, `harness()`, `arshjulDispatcher.js`, `arshjulDispatcher.test.js`
+- **Thin community `Community 31`** (5 nodes): `createArshjulDispatcher()`, `fakeChannel()`, `harness()`, `arshjulDispatcher.js`, `arshjulDispatcher.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Event Thread Feature`** (3 nodes): `eventThread()`, `eventThreadUpdate()`, `Reminder System`
+- **Thin community `Community 44`** (3 nodes): `eventThread()`, `eventThreadUpdate()`, `Reminder System`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Fika List (Google Sheets Sync)`** (2 nodes): `Fika List (Google Sheets Sync)`, `moveToArchived()`
+- **Thin community `Community 67`** (2 nodes): `Fika List (Google Sheets Sync)`, `moveToArchived()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 5: Member Group Resolution (memberG`** (2 nodes): `Task 5: Member Group Resolution (memberGroups)`, `Task 6: listAllGroups + isModerator`
+- **Thin community `Community 68`** (2 nodes): `Task 5: Member Group Resolution (memberGroups)`, `Task 6: listAllGroups + isModerator`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 14: Discord Panel Button (arshjulPa`** (2 nodes): `Task 14: Discord Panel Button (arshjulPanel.js)`, `arshjulPanel.js Approach Removed`
+- **Thin community `Community 69`** (2 nodes): `Task 14: Discord Panel Button (arshjulPanel.js)`, `arshjulPanel.js Approach Removed`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 9: Wheel Route and Access Gate`** (2 nodes): `Task 9: Wheel Route and Access Gate`, `Task 8: GET Wheel hasChannel/viaModerator`
+- **Thin community `Community 70`** (2 nodes): `Task 9: Wheel Route and Access Gate`, `Task 8: GET Wheel hasChannel/viaModerator`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Flat Write Model + Audit Log Rationale`** (2 nodes): `Flat Write Model + Audit Log Rationale`, `Task 9: Write Routes Create/Update/Delete`
+- **Thin community `Community 71`** (2 nodes): `Flat Write Model + Audit Log Rationale`, `Task 9: Write Routes Create/Update/Delete`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 10: Wire Web API into Express`** (2 nodes): `Task 10: Wire Web API into Express`, `Task 11: Wire Routes into Express`
+- **Thin community `Community 72`** (2 nodes): `Task 10: Wire Web API into Express`, `Task 11: Wire Routes into Express`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Test-Channel Gate (arshjulLive)`** (2 nodes): `Test-Channel Gate (arshjulLive)`, `Task 13: Start Dispatcher / Config`
+- **Thin community `Community 73`** (2 nodes): `Test-Channel Gate (arshjulLive)`, `Task 13: Start Dispatcher / Config`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `arshjul.json Drive Backup Gap Risk`** (2 nodes): `arshjul.json Drive Backup Gap Risk`, `Drive Backup Known Gap (Deploy Note)`
+- **Thin community `Community 74`** (2 nodes): `arshjul.json Drive Backup Gap Risk`, `Drive Backup Known Gap (Deploy Note)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `modal_namn nickname handler`** (2 nodes): `modal_namn nickname handler`, `modal_title nickname handler`
+- **Thin community `Community 75`** (2 nodes): `modal_namn nickname handler`, `modal_title nickname handler`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `modal_addSection handler`** (2 nodes): `modal_addSection handler`, `modal_addWorkgroup handler`
+- **Thin community `Community 76`** (2 nodes): `modal_addSection handler`, `modal_addWorkgroup handler`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `modal_editSection- handler`** (2 nodes): `modal_editSection- handler`, `modal_editWorkgroup- handler`
+- **Thin community `Community 77`** (2 nodes): `modal_editSection- handler`, `modal_editWorkgroup- handler`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `oneTimeFunction.js active implementation`** (2 nodes): `oneTimeFunction.js active implementation`, `oneTimeFunction.example.js template`
+- **Thin community `Community 78`** (2 nodes): `oneTimeFunction.js active implementation`, `oneTimeFunction.example.js template`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `MAX_TITLE_LENGTH constant`** (2 nodes): `MAX_TITLE_LENGTH constant`, `Rationale: 100-char title limit matches Discord thread-name limit`
+- **Thin community `Community 79`** (2 nodes): `MAX_TITLE_LENGTH constant`, `Rationale: 100-char title limit matches Discord thread-name limit`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Rationale: 1500-char body limit leaves h`** (2 nodes): `Rationale: 1500-char body limit leaves headroom under Discord's 2000 limit`, `MAX_BODY_LENGTH constant`
+- **Thin community `Community 80`** (2 nodes): `Rationale: 1500-char body limit leaves headroom under Discord's 2000 limit`, `MAX_BODY_LENGTH constant`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `findEventThread stub (features/eventThre`** (2 nodes): `findEventThread stub (features/eventThread)`, `processPassedEvent tests`
+- **Thin community `Community 81`** (2 nodes): `findEventThread stub (features/eventThread)`, `processPassedEvent tests`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `getNickname / getMemberNickname tests`** (2 nodes): `getNickname / getMemberNickname tests`, `createMemberStatusService tests`
+- **Thin community `Community 82`** (2 nodes): `getNickname / getMemberNickname tests`, `createMemberStatusService tests`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `parseCookies / serializeCookie tests`** (2 nodes): `parseCookies / serializeCookie tests`, `createWebSession tests`
+- **Thin community `Community 83`** (2 nodes): `parseCookies / serializeCookie tests`, `createWebSession tests`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `ttlCache Test Suite`** (2 nodes): `ttlCache Test Suite`, `createTtlCache (tested contract)`
+- **Thin community `Community 84`** (2 nodes): `ttlCache Test Suite`, `createTtlCache (tested contract)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Concert Line-up Planner Overview`** (1 nodes): `Concert Line-up Planner Overview`
+- **Thin community `Community 107`** (1 nodes): `Concert Line-up Planner Overview`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `GET /api/me Route`** (1 nodes): `GET /api/me Route`
+- **Thin community `Community 108`** (1 nodes): `GET /api/me Route`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 1: Cookie Parse/Serialize`** (1 nodes): `Task 1: Cookie Parse/Serialize`
+- **Thin community `Community 109`** (1 nodes): `Task 1: Cookie Parse/Serialize`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 2: Signed Session Tokens (webSessio`** (1 nodes): `Task 2: Signed Session Tokens (webSession)`
+- **Thin community `Community 110`** (1 nodes): `Task 2: Signed Session Tokens (webSession)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 3: webAuth Middleware`** (1 nodes): `Task 3: webAuth Middleware`
+- **Thin community `Community 111`** (1 nodes): `Task 3: webAuth Middleware`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 4: Per-Call Redirect URI in OAuth S`** (1 nodes): `Task 4: Per-Call Redirect URI in OAuth Service`
+- **Thin community `Community 112`** (1 nodes): `Task 4: Per-Call Redirect URI in OAuth Service`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 7: Token and Logout Routes`** (1 nodes): `Task 7: Token and Logout Routes`
+- **Thin community `Community 113`** (1 nodes): `Task 7: Token and Logout Routes`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 8: GET /api/web/me Route`** (1 nodes): `Task 8: GET /api/web/me Route`
+- **Thin community `Community 114`** (1 nodes): `Task 8: GET /api/web/me Route`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 11: Frontend Project and API Client`** (1 nodes): `Task 11: Frontend Project and API Client`
+- **Thin community `Community 115`** (1 nodes): `Task 11: Frontend Project and API Client`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 15: End-to-End Verification`** (1 nodes): `Task 15: End-to-End Verification`
+- **Thin community `Community 116`** (1 nodes): `Task 15: End-to-End Verification`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 1: Europe/Stockholm Date Utilities`** (1 nodes): `Task 1: Europe/Stockholm Date Utilities`
+- **Thin community `Community 117`** (1 nodes): `Task 1: Europe/Stockholm Date Utilities`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 2: Entry Input Validation`** (1 nodes): `Task 2: Entry Input Validation`
+- **Thin community `Community 118`** (1 nodes): `Task 2: Entry Input Validation`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 5: Role→Channel Resolution`** (1 nodes): `Task 5: Role→Channel Resolution`
+- **Thin community `Community 119`** (1 nodes): `Task 5: Role→Channel Resolution`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 14: apiPatch/apiDelete`** (1 nodes): `Task 14: apiPatch/apiDelete`
+- **Thin community `Community 120`** (1 nodes): `Task 14: apiPatch/apiDelete`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 16: Month Grouping/Banner/Moderator`** (1 nodes): `Task 16: Month Grouping/Banner/Moderator Line`
+- **Thin community `Community 121`** (1 nodes): `Task 16: Month Grouping/Banner/Moderator Line`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 17: Entry Form + CRUD Wiring`** (1 nodes): `Task 17: Entry Form + CRUD Wiring`
+- **Thin community `Community 122`** (1 nodes): `Task 17: Entry Form + CRUD Wiring`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Task 18: Full Verification`** (1 nodes): `Task 18: Full Verification`
+- **Thin community `Community 123`** (1 nodes): `Task 18: Full Verification`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Lineup Data Model (event.lineup array)`** (1 nodes): `Lineup Data Model (event.lineup array)`
+- **Thin community `Community 124`** (1 nodes): `Lineup Data Model (event.lineup array)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Milestone Plan M0-M6`** (1 nodes): `Milestone Plan M0-M6`
+- **Thin community `Community 125`** (1 nodes): `Milestone Plan M0-M6`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Cybrancee/Cloudflare Architecture`** (1 nodes): `Cybrancee/Cloudflare Architecture`
+- **Thin community `Community 126`** (1 nodes): `Cybrancee/Cloudflare Architecture`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Placement Model (Pattern B - placed bool`** (1 nodes): `Placement Model (Pattern B - placed boolean)`
+- **Thin community `Community 127`** (1 nodes): `Placement Model (Pattern B - placed boolean)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `mergeRoster Function Contract`** (1 nodes): `mergeRoster Function Contract`
+- **Thin community `Community 128`** (1 nodes): `mergeRoster Function Contract`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `lineupStore.js Module Contract`** (1 nodes): `lineupStore.js Module Contract`
+- **Thin community `Community 129`** (1 nodes): `lineupStore.js Module Contract`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Text Selectable During Drag Bug`** (1 nodes): `Text Selectable During Drag Bug`
+- **Thin community `Community 130`** (1 nodes): `Text Selectable During Drag Bug`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Mobile Redesign Lineup Planner Design`** (1 nodes): `Mobile Redesign Lineup Planner Design`
+- **Thin community `Community 131`** (1 nodes): `Mobile Redesign Lineup Planner Design`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Finger Arbitration Gesture Model`** (1 nodes): `Finger Arbitration Gesture Model`
+- **Thin community `Community 132`** (1 nodes): `Finger Arbitration Gesture Model`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Drawer Sliver Model`** (1 nodes): `Drawer Sliver Model`
+- **Thin community `Community 133`** (1 nodes): `Drawer Sliver Model`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Lineup Prompt Timeout + No-Join Re-hide `** (1 nodes): `Lineup Prompt Timeout + No-Join Re-hide Design`
+- **Thin community `Community 134`** (1 nodes): `Lineup Prompt Timeout + No-Join Re-hide Design`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Drop 3x Zoom-In Decision`** (1 nodes): `Drop 3x Zoom-In Decision`
+- **Thin community `Community 135`** (1 nodes): `Drop 3x Zoom-In Decision`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Role Resolution by Color`** (1 nodes): `Role Resolution by Color`
+- **Thin community `Community 136`** (1 nodes): `Role Resolution by Color`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Two Levels of Access Control`** (1 nodes): `Two Levels of Access Control`
+- **Thin community `Community 137`** (1 nodes): `Two Levels of Access Control`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `arshjul.json Data Model`** (1 nodes): `arshjul.json Data Model`
+- **Thin community `Community 138`** (1 nodes): `arshjul.json Data Model`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Årshjul Deploy Status Doc`** (1 nodes): `Årshjul Deploy Status Doc`
+- **Thin community `Community 139`** (1 nodes): `Årshjul Deploy Status Doc`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Dot-Swap Ghost/Line Logic`** (1 nodes): `Dot-Swap Ghost/Line Logic`
+- **Thin community `Community 140`** (1 nodes): `Dot-Swap Ghost/Line Logic`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `setMestre (dev)`** (1 nodes): `setMestre (dev)`
+- **Thin community `Community 141`** (1 nodes): `setMestre (dev)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `setMute (dev stub)`** (1 nodes): `setMute (dev stub)`
+- **Thin community `Community 142`** (1 nodes): `setMute (dev stub)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `leaveVoice (dev stub)`** (1 nodes): `leaveVoice (dev stub)`
+- **Thin community `Community 143`** (1 nodes): `leaveVoice (dev stub)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `isInSignups`** (1 nodes): `isInSignups`
+- **Thin community `Community 144`** (1 nodes): `isInSignups`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `state: selectedIds getter/setter/clear`** (1 nodes): `state: selectedIds getter/setter/clear`
+- **Thin community `Community 145`** (1 nodes): `state: selectedIds getter/setter/clear`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Channel/role/category ID constants`** (1 nodes): `Channel/role/category ID constants`
+- **Thin community `Community 146`** (1 nodes): `Channel/role/category ID constants`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `stop`** (1 nodes): `stop`
+- **Thin community `Community 147`** (1 nodes): `stop`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `findEventFile`** (1 nodes): `findEventFile`
+- **Thin community `Community 148`** (1 nodes): `findEventFile`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `loadEvent`** (1 nodes): `loadEvent`
+- **Thin community `Community 149`** (1 nodes): `loadEvent`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `byColor`** (1 nodes): `byColor`
+- **Thin community `Community 150`** (1 nodes): `byColor`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `exchangeCode`** (1 nodes): `exchangeCode`
+- **Thin community `Community 151`** (1 nodes): `exchangeCode`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `requiredFields state (get/set)`** (1 nodes): `requiredFields state (get/set)`
+- **Thin community `Community 152`** (1 nodes): `requiredFields state (get/set)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `permissionSettings state (get/set)`** (1 nodes): `permissionSettings state (get/set)`
+- **Thin community `Community 153`** (1 nodes): `permissionSettings state (get/set)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `previousFikaData state (get/set)`** (1 nodes): `previousFikaData state (get/set)`
+- **Thin community `Community 154`** (1 nodes): `previousFikaData state (get/set)`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `scheduleReplyDeletion tests`** (1 nodes): `scheduleReplyDeletion tests`
+- **Thin community `Community 155`** (1 nodes): `scheduleReplyDeletion tests`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `STATE_KEY sessionStorage key`** (1 nodes): `STATE_KEY sessionStorage key`
+- **Thin community `Community 156`** (1 nodes): `STATE_KEY sessionStorage key`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
@@ -758,7 +749,7 @@ _Questions this graph is uniquely positioned to answer:_
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
 - **What is the exact relationship between `Governing Law (Sweden, unconfirmed)` and `GDPR rights and IMY complaint`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
-- **Why does `get()` connect `Core Bot Command Flow` to `Auth Middleware & Sidebar`, `Yearwheel API Client`, `Drag Bug Reports`, `Lineup API Surface`, `Activity Invite Service`, `Fika Reminder Command`?**
-  _High betweenness centrality (0.189) - this node is a cross-community bridge._
-- **Why does `buildApp()` connect `Auth Middleware & Sidebar` to `Core Bot Command Flow`, `Lineup Canvas & Debug`, `Arshjul Dispatch Tick`, `Drag Bug Reports`, `Lineup API Surface`, `Member Groups Service`?**
+- **Why does `get()` connect `Community 0` to `Community 1`, `Community 2`, `Community 4`, `Community 7`, `Community 9`, `Community 10`, `Community 19`, `Community 20`?**
+  _High betweenness centrality (0.197) - this node is a cross-community bridge._
+- **Why does `buildApp()` connect `Community 2` to `Community 0`, `Community 1`, `Community 6`, `Community 7`, `Community 9`, `Community 10`?**
   _High betweenness centrality (0.131) - this node is a cross-community bridge._

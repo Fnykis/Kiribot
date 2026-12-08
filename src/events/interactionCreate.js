@@ -28,6 +28,7 @@ const setInactiveMenu = require('../interactions/menus/setInactiveMenu');
 // Commands
 const infoCommand = require('../commands/info');
 const executeOneTimeFunctionCommand = require('../commands/executeOneTimeFunction');
+const showSetup = require('../features/showSetup');
 
 
 const { ActionRowBuilder, ButtonBuilder, ButtonStyle, MessageFlags } = require('discord.js');
@@ -47,12 +48,15 @@ module.exports = {
 			} else if (interaction.isContextMenuCommand()) {
 				if (interaction.commandName === 'Ändra signup') {
 					await handleChangeSignup(interaction);
+				} else if (interaction.commandName === showSetup.COMMAND_NAME) {
+					await showSetup.executeCommand(interaction);
 				}
 
 			} else if (interaction.isButton()) {
 				logUiInteraction(interaction);
 				const customId = interaction.customId;
-				if (profileButtons.matches(customId)) await profileButtons.execute(interaction);
+				if (showSetup.matches(customId)) await showSetup.execute(interaction);
+				else if (profileButtons.matches(customId)) await profileButtons.execute(interaction);
 				else if (signupButtons.matches(customId)) await signupButtons.execute(interaction);
 				else if (showSignupsButtons.matches(customId)) await showSignupsButtons.execute(interaction);
 				else if (contactButtons.matches(customId)) await contactButtons.execute(interaction);
@@ -64,7 +68,8 @@ module.exports = {
 
 			} else if (interaction.isModalSubmit()) {
 				const customId = interaction.customId;
-				if (profileModals.matches(customId)) await profileModals.execute(interaction);
+				if (showSetup.matches(customId)) await showSetup.execute(interaction);
+				else if (profileModals.matches(customId)) await profileModals.execute(interaction);
 				else if (workgroupModals.matches(customId)) await workgroupModals.execute(interaction);
 				else if (signupModals.matches(customId)) await signupModals.execute(interaction);
 				else if (infoModals.matches(customId)) await infoModals.execute(interaction);
@@ -72,7 +77,8 @@ module.exports = {
 			} else if (interaction.isStringSelectMenu()) {
 				logUiInteraction(interaction);
 				const customId = interaction.customId;
-				if (signupDropdowns.matches(customId)) await signupDropdowns.execute(interaction);
+				if (showSetup.matches(customId)) await showSetup.execute(interaction);
+				else if (signupDropdowns.matches(customId)) await signupDropdowns.execute(interaction);
 				else if (editSignupDropdown.matches(customId)) await editSignupDropdown.execute(interaction);
 				else if (reminderDropdown.matches(customId)) await reminderDropdown.execute(interaction);
 
