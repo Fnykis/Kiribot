@@ -197,7 +197,7 @@ async function postFikaList(update) {
 					const updateTime = new Intl.DateTimeFormat('sv-SE', {
 						dateStyle: 'short',
 						timeStyle: 'short',
-						hourCycle: 'h24',
+						hourCycle: 'h23',
 						timeZone: 'Europe/Stockholm'
 					}).format(new Date());
 					messageContent += `\n\n-# Senast uppdaterad: ${updateTime}`;

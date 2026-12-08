@@ -27,7 +27,7 @@ async function logActivity(...args) {
         return String(arg);
     }).join(' ');
 
-	const logTime = new Intl.DateTimeFormat('sv-SE', { dateStyle: 'short', timeStyle: 'short', hourCycle: 'h24', timeZone: 'Europe/Stockholm'}).format(new Date());
+	const logTime = new Intl.DateTimeFormat('sv-SE', { dateStyle: 'short', timeStyle: 'short', hourCycle: 'h23', timeZone: 'Europe/Stockholm'}).format(new Date());
 
 	// Categorize log messages with emojis
 	let emoji = '';

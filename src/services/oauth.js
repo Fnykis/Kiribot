@@ -9,7 +9,6 @@ function createOAuthService({ fetch, clientId, clientSecret, redirectUri, verify
             redirect_uri: effectiveRedirectUri
         }).toString();
 
-        if (logger) logger('token exchange payload:', { client_id: clientId, redirect_uri: effectiveRedirectUri, code });
         const res = await fetch('https://discord.com/api/oauth2/token', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },

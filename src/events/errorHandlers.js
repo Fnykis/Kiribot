@@ -7,14 +7,12 @@ function register() {
 		logActivity('Discord client error:', error);
 	});
 
-	// Handle Gateway rate limit errors specifically to prevent unhandled rejections
-	client.on('rateLimit', (rateLimitInfo) => {
-		logActivity(`Gateway rate limit: ${rateLimitInfo.method} ${rateLimitInfo.path} - Retry after ${rateLimitInfo.timeout}ms`);
-	});
-
-	// Handle REST API errors specifically
-	client.rest.on('rateLimited', (rateLimitInfo) => {
-		logActivity('Rate limited by Discord API:', rateLimitInfo);
+	// discord.js queues and retries rate-limited requests automatically. Short per-route
+	// waits (e.g. bulk message deletes hitting the 5-per-5s bucket) are normal — only log
+	// global limits or long waits, which signal a real problem.
+	client.rest.on('rateLimited', (info) => {
+		if (!info.global && info.retryAfter < 10000) return;
+		logActivity(`Rate limited by Discord API: ${info.method} ${info.route} — retry after ${info.retryAfter}ms (global: ${info.global}, scope: ${info.scope})`);
 	});
 
 	client.rest.on('invalidRequestWarning', (invalidRequestWarningData) => {

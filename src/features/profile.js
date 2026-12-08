@@ -2,7 +2,7 @@ const { ActionRowBuilder, ButtonBuilder, ButtonStyle, ChannelType } = require('d
 const client = require('../core/client');
 const logActivity = require('../core/logger');
 const { ch_YourProfile, cat_Sektioner, cat_Arbetsgrupper } = require('../core/constants');
-const { formatChannelName } = require('../utils/stringUtils');
+const { formatChannelName, channelKey } = require('../utils/stringUtils');
 const { getNickname } = require('../utils/interactionUtils');
 
 async function sendInstrumentNotification(role, interaction, action) {
@@ -28,7 +28,7 @@ async function sendInstrumentNotification(role, interaction, action) {
 		}
 
 		const instrumentChannel = category.children.cache.find(channel =>
-			channel.name === channelName && channel.type === ChannelType.GuildText
+			channelKey(channel.name) === channelKey(channelName) && channel.type === ChannelType.GuildText
 		);
 
 		if (!instrumentChannel) {
@@ -70,7 +70,7 @@ async function sendWorkgroupNotification(role, interaction, action) {
 		const channelName = formatChannelName(roleNameLower);
 
 		const workgroupChannel = category.children.cache.find(channel =>
-			channel.name === channelName && channel.type === ChannelType.GuildText
+			channelKey(channel.name) === channelKey(channelName) && channel.type === ChannelType.GuildText
 		);
 
 		if (!workgroupChannel) {

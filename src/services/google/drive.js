@@ -327,6 +327,8 @@ function markDriveLinkPosted(eventData, fileName) {
 	}
 }
 
+const loggedDriveSkips = new Set();
+
 async function processPassedEvent(eventData, fileName) {
 	try {
 		// Skip cancelled events (active:false)
@@ -341,7 +343,11 @@ async function processPassedEvent(eventData, fileName) {
 
 		// Check if Drive folder creation is requested for this event
 		if (eventData.createDriveDir === false || typeof eventData.createDriveDir === 'undefined') {
-			logActivity(`Skipping Drive folder creation for event '${eventData.name}' as per event settings.`);
+			// Log once per event per process — this runs hourly until the event is archived.
+			if (!loggedDriveSkips.has(eventData.id)) {
+				loggedDriveSkips.add(eventData.id);
+				logActivity(`Skipping Drive folder creation for event '${eventData.name}' as per event settings.`);
+			}
 			return;
 		}
 

@@ -67,7 +67,7 @@ async function postInstrumentList(update) {
         "description": description,
         "color": 7419530,
         "footer": {
-            "text": `Senast uppdaterad: ${new Intl.DateTimeFormat('sv-SE', { dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h24', timeZone: 'Europe/Stockholm'}).format(date)}`
+            "text": `Senast uppdaterad: ${new Intl.DateTimeFormat('sv-SE', { dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h23', timeZone: 'Europe/Stockholm'}).format(date)}`
         }
     };
 
@@ -109,7 +109,7 @@ async function postGroupList(update) {
         "description": description,
         "color": 7419530,
         "footer": {
-            "text": `Senast uppdaterad: ${new Intl.DateTimeFormat('sv-SE', { dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h24', timeZone: 'Europe/Stockholm'}).format(date)}`
+            "text": `Senast uppdaterad: ${new Intl.DateTimeFormat('sv-SE', { dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h23', timeZone: 'Europe/Stockholm'}).format(date)}`
         }
     };
 

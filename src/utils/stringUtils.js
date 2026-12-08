@@ -3,7 +3,13 @@ function formatChannelName(name) {
 	return name
 		.toLowerCase() // Convert to lowercase
 		.replace(/\s+/g, '-') // Replace spaces with hyphens
-		.replace(/[^a-z0-9-]/g, ''); // Remove disallowed characters (keep only alphanumeric and hyphens)
+		.replace(/[^\p{L}\p{N}_-]/gu, ''); // Remove disallowed characters (Discord keeps unicode letters like å/ä/ö)
+}
+
+// Accent-insensitive key for matching a role name against a channel name, so
+// "mötesgruppen" finds both #mötesgruppen and #motesgruppen.
+function channelKey(name) {
+	return formatChannelName(name).normalize('NFD').replace(/\p{M}/gu, '');
 }
 
 function makeFileNameFriendly(str) {
@@ -34,4 +40,4 @@ function maskedLinkLabel(name) {
     return label || 'Signup';
 }
 
-module.exports = { formatChannelName, makeFileNameFriendly, truncateText, maskedLinkLabel };
+module.exports = { formatChannelName, channelKey,makeFileNameFriendly, truncateText, maskedLinkLabel };

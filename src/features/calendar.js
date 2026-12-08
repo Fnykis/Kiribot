@@ -196,7 +196,7 @@ async function postCalendar(update) {
 				text: `Senast uppdaterad: ${new Intl.DateTimeFormat('sv-SE', {
 					dateStyle: 'medium',
 					timeStyle: 'short',
-					hourCycle: 'h24',
+					hourCycle: 'h23',
 					timeZone: 'Europe/Stockholm'
 				}).format(date)}`
 			}
