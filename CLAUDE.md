@@ -26,12 +26,13 @@ Any user-facing name (messages, threads, embeds, logs) goes through `src/utils/i
 
 ## ALWAYS: report non-frontend and non-yearwheel file changes
 
-If a response created, modified, or deleted any file outside `frontend/`, `yearwheel/`, `docs/`, or `tests/`, end the message with:
+If a response created, modified, or deleted any file outside `frontend/`, `yearwheel/`, `docs/`, `graphify-out`, or `tests/`, end the message with:
 
 **Files touched outside /frontend and /yearwheel:**
 - `path/file_one`
 - `path/file_two`
 
+The list should be alphabetically sorted, on full path (`aaa/bbb.file` goes before `bbb/aaa.file` in the sorting).
 Omit the section entirely otherwise. Applies regardless of task type (code, config, commits).
 
 ## Frontend dev mode — PROD FIRST
