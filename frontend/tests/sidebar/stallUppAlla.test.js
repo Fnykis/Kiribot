@@ -131,3 +131,44 @@ describe('openStallUppAlla', () => {
         expect(payload).toHaveLength(2);
     });
 });
+
+describe('openStallUppAlla — skakagogo', () => {
+    let modalEl;
+    beforeEach(() => { modalEl = setupDom(); });
+
+    it('ignores skakagogo when member has another instrument', () => {
+        const onSubmit = vi.fn();
+        const event = {
+            signups: {
+                'tarol': [{ id: 'u1', name: 'Alice', response: 'ja' }],
+                'Skakagogo': [
+                    { id: 'u1', name: 'Alice', response: 'ja' },
+                    { id: 'u2', name: 'Bob', response: 'ja' },
+                ],
+            },
+            lineup: [],
+        };
+        openStallUppAlla({ modalEl, event, onSubmit });
+        // No multi → modal skipped
+        expect(modalEl.hidden).toBe(true);
+        expect(onSubmit).toHaveBeenCalledWith(expect.arrayContaining([
+            { userId: 'u1', displayName: 'Alice', instrument: 'tarol' },
+            { userId: 'u2', displayName: 'Bob', instrument: 'Skakagogo' },
+        ]));
+        expect(onSubmit.mock.calls[0][0]).toHaveLength(2);
+    });
+
+    it('still asks when member has two non-skakagogo instruments', () => {
+        const event = {
+            signups: {
+                'tarol': [{ id: 'u1', name: 'Alice', response: 'ja' }],
+                '1:a': [{ id: 'u1', name: 'Alice', response: 'ja' }],
+                'skakagogo': [{ id: 'u1', name: 'Alice', response: 'ja' }],
+            },
+            lineup: [],
+        };
+        openStallUppAlla({ modalEl, event, onSubmit: () => {} });
+        const picks = [...modalEl.querySelectorAll('.stua-pick')].map(b => b.dataset.instrument);
+        expect(picks.sort()).toEqual(['1:a', 'tarol']);
+    });
+});

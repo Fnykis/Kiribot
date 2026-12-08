@@ -1,3 +1,5 @@
+import { dropSecondaryIfOthers } from './secondaryInstruments.js';
+
 const VALID = new Set(['ja', 'kanske']);
 
 export function openStallUppAlla({ modalEl, event, onSubmit }) {
@@ -13,10 +15,12 @@ export function openStallUppAlla({ modalEl, event, onSubmit }) {
         }
     }
 
-    // Split into single- and multi-instrument groups
+    // Split into single- and multi-instrument groups. Secondary instruments
+    // (skakagogo) are ignored when the member has another instrument.
     const single = new Map();
     const multi = new Map();
     for (const [userId, data] of userInstruments) {
+        data.instruments = dropSecondaryIfOthers(data.instruments);
         if (data.instruments.size === 1) single.set(userId, data);
         else multi.set(userId, data);
     }

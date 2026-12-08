@@ -106,3 +106,34 @@ describe('renderAvailable', () => {
         expect(container.querySelectorAll('.available-section')).toHaveLength(2);
     });
 });
+
+describe('computeAvailable — skakagogo', () => {
+    const event = {
+        lineup: [],
+        signups: {
+            'tarol': [
+                { name: 'Alice', id: 'u1', response: 'ja' },
+                { name: 'Nils',  id: 'u3', response: 'nej' },
+            ],
+            'skakagogo': [
+                { name: 'Alice', id: 'u1', response: 'ja' },
+                { name: 'Bob',   id: 'u2', response: 'ja' },
+                { name: 'Nils',  id: 'u3', response: 'ja' },
+            ],
+        },
+    };
+
+    it('hides members with another instrument from skakagogo section', () => {
+        const ids = computeAvailable(event)['skakagogo'].map(e => e.id);
+        expect(ids).not.toContain('u1');
+    });
+
+    it('keeps skakagogo-only members (nej on other instrument does not count)', () => {
+        const ids = computeAvailable(event)['skakagogo'].map(e => e.id);
+        expect(ids).toEqual(['u2', 'u3']);
+    });
+
+    it('still lists member under their primary instrument', () => {
+        expect(computeAvailable(event)['tarol'].map(e => e.id)).toEqual(['u1']);
+    });
+});
