@@ -1,7 +1,7 @@
 const { google } = require('googleapis');
 const fs = require('fs');
 const path = require('path');
-const { PermissionFlagsBits } = require('discord.js');
+const { PermissionFlagsBits, MessageFlags } = require('discord.js');
 const lockFile = require('lockfile');
 const { createAuth } = require('./auth');
 const logActivity = require('../../core/logger');
@@ -888,36 +888,36 @@ async function cleanupOldBackups() {
 	}
 }
 
-// Check for empty Drive folders created this month and notify Grupp Media
+// Check for empty Drive folders created last month and notify Grupp Media
 async function checkEmptyDriveFolders() {
 	try {
 		const auth = createAuth(['https://www.googleapis.com/auth/drive']);
 		const drive = google.drive({ version: 'v3', auth });
 
 		const now = new Date();
-		const currentYear = String(now.getFullYear());
-
-		// Find the current year folder
-		const yearFolderId = await findOrCreateYearFolder(drive, currentYear);
-
-		// List all subfolders in the year folder, including createdTime
-		const foldersResponse = await drive.files.list({
-			q: `'${yearFolderId}' in parents and mimeType='application/vnd.google-apps.folder' and trashed=false`,
-			fields: 'files(id, name, createdTime, webViewLink)',
-		});
-
-		if (!foldersResponse.data.files || foldersResponse.data.files.length === 0) {
-			return;
-		}
 
 		// Filter to folders created last month
 		const monthStart = new Date(now.getFullYear(), now.getMonth() - 1, 1);
 		const monthEnd = new Date(now.getFullYear(), now.getMonth(), 1);
 
-		const thisMonthFolders = foldersResponse.data.files.filter(folder => {
-			const created = new Date(folder.createdTime);
-			return created >= monthStart && created < monthEnd;
-		});
+		// Folders are filed by event year, so the January run must also look in last year's folder
+		const years = new Set([monthStart.getFullYear(), now.getFullYear()]);
+
+		const thisMonthFolders = [];
+		for (const year of years) {
+			const yearFolderId = await findOrCreateYearFolder(drive, String(year));
+
+			// List all subfolders in the year folder, including createdTime
+			const foldersResponse = await drive.files.list({
+				q: `'${yearFolderId}' in parents and mimeType='application/vnd.google-apps.folder' and trashed=false`,
+				fields: 'files(id, name, createdTime, webViewLink)',
+			});
+
+			thisMonthFolders.push(...(foldersResponse.data.files || []).filter(folder => {
+				const created = new Date(folder.createdTime);
+				return created >= monthStart && created < monthEnd;
+			}));
+		}
 
 		if (thisMonthFolders.length === 0) {
 			return;
@@ -949,13 +949,16 @@ async function checkEmptyDriveFolders() {
 
 		const folderList = emptyFolders.map(f => {
 			const url = f.webViewLink || `https://drive.google.com/drive/folders/${f.id}`;
-			return `- **${f.name}** — [Öppna i Drive](${url})`;
+			return `- ${f.name} — [Öppna i Drive](${url})`;
 		}).join('\n');
 
 		const monthNames = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
 		const lastMonth = monthNames[monthStart.getMonth()];
 
-		await channel.send(`📂 **Mappar som skapade i ${lastMonth} som fortfarande är tomma:**\n\n${folderList}`);
+		await channel.send({
+			content: `## 📂 Mappar som skapades i ${lastMonth} som fortfarande är tomma\nDessa kan alltså antagligen tas bort!\n\n${folderList}`,
+			flags: MessageFlags.SuppressEmbeds,
+		});
 
 	} catch (error) {
 		logActivity(`Error in checkEmptyDriveFolders: ${error.message}`);
