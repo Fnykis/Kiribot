@@ -1,4 +1,4 @@
-const { Client, GatewayIntentBits } = require('discord.js');
+const { Client, GatewayIntentBits, Partials } = require('discord.js');
 
 const client = new Client({
 	intents: [
@@ -7,7 +7,10 @@ const client = new Client({
 		GatewayIntentBits.GuildMessages,
 		GatewayIntentBits.MessageContent,
 		GatewayIntentBits.GuildVoiceStates,
-	]
+		GatewayIntentBits.GuildMessageReactions,
+	],
+	// Needed so reactions on messages from before the last restart still fire messageReactionAdd.
+	partials: [Partials.Message, Partials.Reaction, Partials.User],
 });
 
 client.setMaxListeners(30);

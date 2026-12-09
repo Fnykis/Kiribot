@@ -10,6 +10,9 @@ const { start: startExpress } = require('./core/express');
 // Register error handlers before anything else
 registerErrorHandlers();
 
+// Yearly message/reaction metrics: periodic flush + flush on shutdown
+require('./core/messageMetrics').start();
+
 // Auto-load all event handlers
 const eventsPath = path.join(__dirname, 'events');
 const eventFiles = fs.readdirSync(eventsPath).filter(file => file.endsWith('.js') && file !== 'errorHandlers.js');
