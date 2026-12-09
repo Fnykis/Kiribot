@@ -162,6 +162,13 @@ export function createDevData(rawEvents) {
         return allInstruments();
     }
 
+    // Mirrors /api/instruments/roles ([{ id, name }]). Dev mode has no guild to
+    // read role IDs from, so it returns none and the frontend falls back to the
+    // known role names in instrumentRoles.js.
+    function getInstrumentRoles() {
+        return [];
+    }
+
     function changeInstrument({ concertId, userId, instrument }) {
         if (!concertId || !userId || !instrument) throw httpError('invalid_body', 400);
         if (!allInstruments().includes(instrument)) throw httpError('invalid_instrument', 400);
@@ -173,5 +180,5 @@ export function createDevData(rawEvents) {
         return event;
     }
 
-    return { getConcerts, getState, getMembers, getInstruments, place, move, changeInstrument, setMestre, remove, setMute, leaveVoice };
+    return { getConcerts, getState, getMembers, getInstruments, getInstrumentRoles, place, move, changeInstrument, setMestre, remove, setMute, leaveVoice };
 }

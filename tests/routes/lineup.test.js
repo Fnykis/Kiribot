@@ -429,3 +429,23 @@ test('changeInstrument: response omits signup notes, store keeps them', async ()
     assertNoNotes(res.body);
     assertStoredNote(store);
 });
+
+// ---------- INSTRUMENT ROLES ----------
+
+test('instrument roles: returns [{ id, name }] from getRoles', async () => {
+    const { createInstrumentRolesRoute } = require('../../src/routes/api/lineup');
+    const roles = [{ id: 'r1', name: 'skak/agogo' }, { id: 'r2', name: 'tarol' }];
+    const handler = createInstrumentRolesRoute({ getRoles: () => roles });
+    const res = mockRes();
+    await handler({ user: { id: 'me' } }, res);
+    assert.strictEqual(res.statusCode, 200);
+    assert.deepStrictEqual(res.body, roles);
+});
+
+test('instrument roles: empty array when guild unavailable', async () => {
+    const { createInstrumentRolesRoute } = require('../../src/routes/api/lineup');
+    const handler = createInstrumentRolesRoute({ getRoles: () => undefined });
+    const res = mockRes();
+    await handler({ user: { id: 'me' } }, res);
+    assert.deepStrictEqual(res.body, []);
+});

@@ -39,6 +39,10 @@ export async function fetchInstruments(token) {
     return isDevMode ? dev().getInstruments() : get('/api/instruments', token);
 }
 
+export async function fetchInstrumentRoles(token) {
+    return isDevMode ? dev().getInstrumentRoles() : get('/api/instruments/roles', token);
+}
+
 export async function changeInstrument(body, token) {
     return isDevMode ? dev().changeInstrument(body) : post('/api/lineup/instrument', body, token);
 }

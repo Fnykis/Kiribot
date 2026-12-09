@@ -1,4 +1,5 @@
 import { getSelectedIds, getMestres } from '../state.js';
+import { instrumentKey } from '../instrumentRoles.js';
 
 let _staleTipDocHandler = false;
 function installStaleTipDocHandler() {
@@ -15,49 +16,49 @@ export const STAGE_H = 600;
 export const DOT_SIZE = 44; // matches .stage-dot width/height in CSS
 export const GRID_STEP = 36;
 
+// Keyed by instrumentKey() (role ID based, see instrumentRoles.js), so a
+// renamed role keeps its label and colour.
 const INSTRUMENT_ABBREV = {
-    '1:a': '1', '2:a': '2', '3:a': '3', '4:a': '4',
-    'repinique': 'rep', 'repenique': 'rep', 'skak/agogo': 'sk', 'tarol': 'tar', 'timbal': 'tim',
+    '1a': '1', '2a': '2', '3a': '3', '4a': '4',
+    'rep': 'rep', 'skak': 'sk', 'tarol': 'tar', 'timbal': 'tim',
 };
 
-export function abbreviateInstrument(key) {
-    return INSTRUMENT_ABBREV[key] ?? key.slice(0, 3);
+export function abbreviateInstrument(name) {
+    return INSTRUMENT_ABBREV[instrumentKey(name)] ?? String(name ?? '').slice(0, 3);
 }
 
 const INSTRUMENT_COLORS = {
-    '1:a':        '#e74c3c',
-    '2:a':        '#e67e22',
-    '3:a':        '#f1c40f',
-    '4:a':        '#2ecc71',
-    'repinique':  '#3498db',
-    'repenique':  '#3498db',
-    'skak/agogo': '#9b59b6',
-    'tarol':      '#1abc9c',
-    'timbal':     '#e91e63',
+    '1a':     '#e74c3c',
+    '2a':     '#e67e22',
+    '3a':     '#f1c40f',
+    '4a':     '#2ecc71',
+    'rep':    '#3498db',
+    'skak':   '#9b59b6',
+    'tarol':  '#1abc9c',
+    'timbal': '#e91e63',
 };
 const DEFAULT_COLOR = '#95a5a6';
 
 const INSTRUMENT_GLOW = {
-    '1:a':        'rgba(231, 76, 60, 0.55)',
-    '2:a':        'rgba(230, 126, 34, 0.55)',
-    '3:a':        'rgba(241, 196, 15, 0.55)',
-    '4:a':        'rgba(46, 204, 113, 0.55)',
-    'repinique':  'rgba(52, 152, 219, 0.55)',
-    'repenique':  'rgba(52, 152, 219, 0.55)',
-    'skak/agogo': 'rgba(155, 89, 182, 0.55)',
-    'tarol':      'rgba(26, 188, 156, 0.55)',
-    'timbal':     'rgba(233, 30, 99, 0.55)',
+    '1a':     'rgba(231, 76, 60, 0.55)',
+    '2a':     'rgba(230, 126, 34, 0.55)',
+    '3a':     'rgba(241, 196, 15, 0.55)',
+    '4a':     'rgba(46, 204, 113, 0.55)',
+    'rep':    'rgba(52, 152, 219, 0.55)',
+    'skak':   'rgba(155, 89, 182, 0.55)',
+    'tarol':  'rgba(26, 188, 156, 0.55)',
+    'timbal': 'rgba(233, 30, 99, 0.55)',
 };
 const DEFAULT_GLOW = 'rgba(149, 165, 166, 0.45)';
 
 function instrumentGlow(instrument) {
-    return INSTRUMENT_GLOW[instrument] ?? DEFAULT_GLOW;
+    return INSTRUMENT_GLOW[instrumentKey(instrument)] ?? DEFAULT_GLOW;
 }
 
 const _prevUserIds = new Set();
 
 export function instrumentColor(instrument) {
-    return INSTRUMENT_COLORS[instrument] ?? DEFAULT_COLOR;
+    return INSTRUMENT_COLORS[instrumentKey(instrument)] ?? DEFAULT_COLOR;
 }
 
 // Returns SVG viewBox (0-100) endpoints trimmed to dot edges.

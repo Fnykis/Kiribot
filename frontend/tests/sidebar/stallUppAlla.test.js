@@ -1,5 +1,6 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { openStallUppAlla } from '../../src/sidebar/stallUppAlla.js';
+import { setInstrumentRoles } from '../../src/instrumentRoles.js';
 
 function makeEvent() {
     return {
@@ -132,16 +133,17 @@ describe('openStallUppAlla', () => {
     });
 });
 
-describe('openStallUppAlla — skakagogo', () => {
+describe('openStallUppAlla — skak/agogo (secondary)', () => {
     let modalEl;
-    beforeEach(() => { modalEl = setupDom(); });
+    beforeEach(() => { modalEl = setupDom(); setInstrumentRoles([]); });
+    afterEach(() => setInstrumentRoles([]));
 
-    it('ignores skakagogo when member has another instrument', () => {
+    it('ignores secondary when member has another instrument', () => {
         const onSubmit = vi.fn();
         const event = {
             signups: {
                 'tarol': [{ id: 'u1', name: 'Alice', response: 'ja' }],
-                'Skakagogo': [
+                'Skak/agogo': [
                     { id: 'u1', name: 'Alice', response: 'ja' },
                     { id: 'u2', name: 'Bob', response: 'ja' },
                 ],
@@ -153,17 +155,17 @@ describe('openStallUppAlla — skakagogo', () => {
         expect(modalEl.hidden).toBe(true);
         expect(onSubmit).toHaveBeenCalledWith(expect.arrayContaining([
             { userId: 'u1', displayName: 'Alice', instrument: 'tarol' },
-            { userId: 'u2', displayName: 'Bob', instrument: 'Skakagogo' },
+            { userId: 'u2', displayName: 'Bob', instrument: 'Skak/agogo' },
         ]));
         expect(onSubmit.mock.calls[0][0]).toHaveLength(2);
     });
 
-    it('still asks when member has two non-skakagogo instruments', () => {
+    it('still asks when member has two non-secondary instruments', () => {
         const event = {
             signups: {
                 'tarol': [{ id: 'u1', name: 'Alice', response: 'ja' }],
                 '1:a': [{ id: 'u1', name: 'Alice', response: 'ja' }],
-                'skakagogo': [{ id: 'u1', name: 'Alice', response: 'ja' }],
+                'skak/agogo': [{ id: 'u1', name: 'Alice', response: 'ja' }],
             },
             lineup: [],
         };

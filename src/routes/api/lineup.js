@@ -140,6 +140,14 @@ function createInstrumentsRoute({ instrumentList }) {
     };
 }
 
+// Instrument roles as [{ id, name }] with their current Discord names. The
+// planner keys colours/layout on role ID, so a renamed role keeps its styling.
+function createInstrumentRolesRoute({ getRoles }) {
+    return function instrumentRolesRoute(_req, res) {
+        return res.json(getRoles() || []);
+    };
+}
+
 function createChangeInstrumentRoute({ lineupStore, instrumentList }) {
     return async function changeInstrumentRoute(req, res) {
         const { concertId, userId, instrument } = req.body || {};
@@ -169,4 +177,4 @@ function createChangeInstrumentRoute({ lineupStore, instrumentList }) {
     };
 }
 
-module.exports = { createPlaceRoute, createMoveRoute, createMestreRoute, createRemoveRoute, createInstrumentsRoute, createChangeInstrumentRoute };
+module.exports = { createPlaceRoute, createMoveRoute, createMestreRoute, createRemoveRoute, createInstrumentsRoute, createInstrumentRolesRoute, createChangeInstrumentRoute };

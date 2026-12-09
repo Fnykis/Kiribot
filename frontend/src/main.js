@@ -41,8 +41,10 @@ import {
     leaveVoice,
     shareLineupImage,
     fetchInstruments,
+    fetchInstrumentRoles,
     changeInstrument,
 } from './dataSource.js';
+import { setInstrumentRoles } from './instrumentRoles.js';
 import { createVoiceControls } from './voiceControls.js';
 import {
     setEvent,
@@ -521,6 +523,15 @@ async function loadPlanner(concertId) {
         // backend missing /api/instruments → 404).
         console.error('fetchInstruments failed — instrument (drum) button will be hidden:', err);
         instruments = [];
+    }
+
+    try {
+        setInstrumentRoles(await fetchInstrumentRoles(_accessToken));
+        renderAvailable(sidebarInner, getEvent());
+        renderStage(stage, getEvent());
+    } catch (err) {
+        // Non-fatal: falls back to the known role names in instrumentRoles.js.
+        console.error('fetchInstrumentRoles failed — using fallback instrument names:', err);
     }
 
     const placeAndRender = async (payload) => {

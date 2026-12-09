@@ -1,6 +1,9 @@
+import { instrumentKey } from '../instrumentRoles.js';
+
+// Instrument keys (role ID based, see instrumentRoles.js).
 // Row order top→bottom (back→front of stage)
-const MAIN_ROW_ORDER = ['repinique', 'repenique', 'tarol', '3:a', '4:a'];
-const RIGHT_COLUMN_INSTRUMENTS = new Set(['timbal', 'skak/agogo']);
+const MAIN_ROW_ORDER = ['rep', 'tarol', '3a', '4a'];
+const RIGHT_COLUMN_INSTRUMENTS = new Set(['timbal', 'skak']);
 
 export function computeAutoPositions(members, gridStep, stageW, stageH) {
     const pad = gridStep;
@@ -12,17 +15,18 @@ export function computeAutoPositions(members, gridStep, stageW, stageH) {
     const byInstrument = {};
     const rightCol = [];
     for (const m of members) {
-        if (RIGHT_COLUMN_INSTRUMENTS.has(m.instrument)) {
+        const key = instrumentKey(m.instrument) ?? m.instrument;
+        if (RIGHT_COLUMN_INSTRUMENTS.has(key)) {
             rightCol.push(m);
         } else {
-            (byInstrument[m.instrument] ??= []).push(m);
+            (byInstrument[key] ??= []).push(m);
         }
     }
 
     // Build rows: 1:a and 2:a interleaved into one row, rest in order
     const rows = [];
-    const s1 = byInstrument['1:a'] || [];
-    const s2 = byInstrument['2:a'] || [];
+    const s1 = byInstrument['1a'] || [];
+    const s2 = byInstrument['2a'] || [];
     if (s1.length > 0 || s2.length > 0) {
         const interleaved = [];
         const len = Math.max(s1.length, s2.length);

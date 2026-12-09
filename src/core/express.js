@@ -38,6 +38,7 @@ const {
     createMestreRoute,
     createRemoveRoute,
     createInstrumentsRoute,
+    createInstrumentRolesRoute,
     createChangeInstrumentRoute
 } = require('../routes/api/lineup');
 const createGuildMembersRoute = require('../routes/api/guildMembers');
@@ -179,6 +180,17 @@ function buildApp({ client, config }) {
 
     app.get('/api/instruments', authMiddleware,
         createInstrumentsRoute({ instrumentList }));
+    // Same role filter as checkRoles() in features/lists.js (instrument colour).
+    app.get('/api/instruments/roles', authMiddleware,
+        createInstrumentRolesRoute({
+            getRoles: () => {
+                const guild = client.guilds.cache.get(config.guildId);
+                if (!guild) return [];
+                return guild.roles.cache
+                    .filter(role => role.hexColor === hex_instr)
+                    .map(role => ({ id: role.id, name: role.name }));
+            }
+        }));
 
     app.post('/api/lineup/place', authMiddleware, lineupLimiter,
         asyncRoute(createPlaceRoute({

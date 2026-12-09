@@ -1,5 +1,6 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { computeAvailable, renderAvailable } from '../../src/sidebar/available.js';
+import { setInstrumentRoles } from '../../src/instrumentRoles.js';
 
 const sampleEvent = {
     lineup: [
@@ -107,7 +108,10 @@ describe('renderAvailable', () => {
     });
 });
 
-describe('computeAvailable — skakagogo', () => {
+describe('computeAvailable — skak/agogo (secondary)', () => {
+    beforeEach(() => setInstrumentRoles([]));
+    afterEach(() => setInstrumentRoles([]));
+
     const event = {
         lineup: [],
         signups: {
@@ -115,7 +119,7 @@ describe('computeAvailable — skakagogo', () => {
                 { name: 'Alice', id: 'u1', response: 'ja' },
                 { name: 'Nils',  id: 'u3', response: 'nej' },
             ],
-            'skakagogo': [
+            'skak/agogo': [
                 { name: 'Alice', id: 'u1', response: 'ja' },
                 { name: 'Bob',   id: 'u2', response: 'ja' },
                 { name: 'Nils',  id: 'u3', response: 'ja' },
@@ -123,13 +127,13 @@ describe('computeAvailable — skakagogo', () => {
         },
     };
 
-    it('hides members with another instrument from skakagogo section', () => {
-        const ids = computeAvailable(event)['skakagogo'].map(e => e.id);
+    it('hides members with another instrument from secondary section', () => {
+        const ids = computeAvailable(event)['skak/agogo'].map(e => e.id);
         expect(ids).not.toContain('u1');
     });
 
-    it('keeps skakagogo-only members (nej on other instrument does not count)', () => {
-        const ids = computeAvailable(event)['skakagogo'].map(e => e.id);
+    it('keeps secondary-only members (nej on other instrument does not count)', () => {
+        const ids = computeAvailable(event)['skak/agogo'].map(e => e.id);
         expect(ids).toEqual(['u2', 'u3']);
     });
 

@@ -195,3 +195,9 @@ describe('signup notes', () => {
         expect(noNotes(updated)).toBe(true);
     });
 });
+
+describe('getInstrumentRoles', () => {
+    it('returns an empty list (no guild in dev mode)', () => {
+        expect(createDevData(sampleEvents()).getInstrumentRoles()).toEqual([]);
+    });
+});
